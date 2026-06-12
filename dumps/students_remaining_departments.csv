@@ -1,0 +1,1291 @@
+roll_number,student_name,department,email,phone,source
+23H71A0201,Abdul Hameed,EEE,abdulhameed@mictech.edu.in,9515992956,pdf
+23H71A0202,Amirisetti Venkatesh,EEE,amirisettivenkatesh@mictech.edu.in,7481973789,pdf
+23H71A0203,Battu Naga Vamsi,EEE,battunagavamsi@mictech.edu.in,7842141328,pdf
+23H71A0205,Cheepinapi Mukesh,EEE,cheepenapimukesh@mictech.edu.in,6301621826,pdf
+23H71A0206,Goda Suresh,EEE,godasuresh@mictech.edu.in,9949070805,pdf
+23H71A0207,Indla Guru Venkata Sai Subrahma,EEE,ninydalmagurusubrahmanayam@mictech.edu.in,9133934546,pdf
+23H71A0209,Kambampati Charan Balaji,EEE,kambampaticharan@mictech.edu.in,7601000871,pdf
+23H71A0211,Kappavarapu Manasa Usha,EEE,kappavarapumanasa@mictech.edu.in,8008339319,pdf
+23H71A0212,Kondapalli Hemanth,EEE,kondapallihemanth@mictech.edu.in,9908330918,pdf
+23H71A0213,Lanjapalli Digvijay Kanth,EEE,lanjapallidigvijay@mictech.edu.in,8790315057,pdf
+23H71A0215,Makani Sri Harika,EEE,makanisriharika@mictech.edu.in,9963991702,pdf
+23H71A0216,Mangisetti Jhansi,EEE,mangisettijhansi@mictech.edu.in,8919667129,pdf
+23H71A0217,Markapuram Shyam Sundar,EEE,shyamsundarm@mictech.edu.in,9246317657,pdf
+23H71A0218,Mudili Chaitanya,EEE,mudilichaitanya@mictech.edu.in,9247470444,pdf
+23H71A0221,Palagani Syam Sunder,EEE,palaganisyamsunder@mictech.edu.in,9490702869,pdf
+23H71A0223,Satti Dinesh,EEE,sattidinesh@mictech.edu.in,9542039103,pdf
+23H71A0224,Shaik Meera Hussain,EEE,meerashaik@mictech.edu.in,7601005192,pdf
+23H71A0225,Shaik Nagul Meera,EEE,nagulmeerashaik@mictech.edu.in,9948577807,pdf
+23H71A0227,Vemula Sai Gopi,EEE,vemulasaigopi@mictech.edu.in,9059621386,pdf
+23H71A0230,Yerramsetti Vyshali,EEE,yerramsettivyshali@mictech.edu.in,9963044778,pdf
+23H71A0232,Joga. Rohith,EEE,jogarohith@mictech.edu.in,8106009698,pdf
+23H71A0301,Annem Hemanth Kumar,ME,annemhemanth@mictech.edu.in,9676545477,pdf
+23H71A0303,Metikala Srinivas,ME,metikalasrinivas@mictech.edu.in,9676515749,pdf
+23H71A0305,Tatiparthi Mahendra Reddy,ME,tatiparthimahendra@mictech.edu.in,8977135825,pdf
+23H71A0401,Adepu Venkata Nanda Kishore,ECE,adepunandakishore@mictech.edu.in,7780236291,pdf
+23H71A0402,Adimalla Sandhya Rani,ECE,adimallasandhya@mictech.edu.in,8008182349,pdf
+23H71A0403,Annapureddy Meghana Reddy,ECE,annapureddymeghana@mictech.edu.in,9030320433,pdf
+23H71A0404,Avuladoddi Jaya Sri,ECE,avuladoddijayasri@mictech.edu.in,7981630619,pdf
+23H71A0407,Chilukuri Akash,ECE,chilukuriakash@mictech.edu.in,9949885530,pdf
+23H71A0409,Damuluri Murali Karthik,ECE,damulurikarthik@mictech.edu.in,7673966004,pdf
+23H71A0410,Dasyam Sanju Sri,ECE,dasyamsanjusri@mictech.edu.in,9063539334,pdf
+23H71A0411,Devalla Prasanna Kumar,ECE,devallaprasannakumar@mictech.edu.in,9949829235,pdf
+23H71A0412,Dudaka Vamsi,ECE,dudakavamsi@mictech.edu.in,9704369957,pdf
+23H71A0413,Dudaka Vinay,ECE,dudakavinay@mictech.edu.in,9121836898,pdf
+23H71A0414,Gade Saranya,ECE,gadesaranya@mictech.edu.in,9908753224,pdf
+23H71A0415,Goda Tirumala Venu Manohar Reddy,ECE,godamanohar@mictech.edu.in,8106269302,pdf
+23H71A0416,Gudela Jayanth Naga Srinivas,ECE,gudelajayanth@mictech.edu.in,6302399276,pdf
+23H71A0417,Janga Ramya,ECE,jangaramya@mictech.edu.in,8885011903,pdf
+23H71A0418,Kakarla Venkata Lakshmi Narayana,ECE,kakarlanarayana@mictech.edu.in,6304698564,pdf
+23H71A0420,Karise Rajarao,ECE,kariserajarao@mictech.edu.in,7702386405,pdf
+23H71A0421,Karubuktha Mahima Akarshana Kumar,ECE,karubukthaakarshanakumar@mictech.edu.in,8333838097,pdf
+23H71A0423,Kodi Vinod,ECE,kodivinod@mictech.edu.in,9492458225,pdf
+23H71A0424,Kolli Ajay Babu,ECE,kolliajaybabu@mictech.edu.in,9392861474,pdf
+23H71A0425,Kondapalli Tharun,ECE,kondapallitharun@mictech.edu.in,9542705597,pdf
+23H71A0426,Kondoju Srilakshmi,ECE,kondojusrilakshmi@mictech.edu.in,8019189605,pdf
+23H71A0427,Kunapareddy Thanu Sri,ECE,kunapareddythanusri@mictech.edu.in,9550238034,pdf
+23H71A0428,Kuncham Ganesh,ECE,kunchamganesh@mictech.edu.in,9848463274,pdf
+23H71A0429,Kurapati Dharani,ECE,kurapatidharani@mictech.edu.in,9866755025,pdf
+23H71A0431,Mullangi Ashish,ECE,mullangiashish@mictech.edu.in,8179551549,pdf
+23H71A0432,Namburi Manoju,ECE,namburimanoj@mictech.edu.in,9000826513,pdf
+23H71A0433,Nimmala Kavya,ECE,nimmalakavya@mictech.edu.in,9704529212,pdf
+23H71A0434,Nuthalapati Tejasri,ECE,nuthalapatitejasri@mictech.edu.in,9912164229,pdf
+23H71A0435,Onteru Avula Raju,ECE,onteruavularaju@mictech.edu.in,8466878727,pdf
+23H71A0436,P Bhaskara Kumar,ECE,pbhaskara@mictech.edu.in,9963766025,pdf
+23H71A0438,Patan Azeem,ECE,patanazeem@mictech.edu.in,9059525268,pdf
+23H71A0439,Pathapati Ashok Reddy,ECE,pathapatiashok@mictech.edu.in,9059381532,pdf
+23H71A0440,Penumalli Naga Vijay Kumar,ECE,penumallinagavijay@mictech.edu.in,9347459717,pdf
+23H71A0441,Polisetti Durga Prasad,ECE,polisettidurgaprasad@mictech.edu.in,6281289598,pdf
+23H71A0442,Ramisetti Koteswaramma,ECE,ramisettikoteswaramma@mictech.edu.in,6302470083,pdf
+23H71A0443,Rebba Leena Sri,ECE,rebbaleena@mictech.edu.in,9110565342,pdf
+23H71A0444,Rentapalli Venkata Naga Sobha Rani,ECE,rentapallisobharani@mictech.edu.in,8341728570,pdf
+23H71A0445,Sajja Yaswanth,ECE,sajjayaswanth@mictech.edu.in,8498009919,pdf
+23H71A0446,Seelam Chandrasekhar,ECE,seelamchandrasekhar@mictech.edu.in,9704319859,pdf
+23H71A0447,Seelam Sravanthi,ECE,seelamsravanthi@mictech.edu.in,6303461673,pdf
+23H71A0449,Shaik Javed Rahim,ECE,shaikjavedrahim@mictech.edu.in,7036209758,pdf
+23H71A0450,Shaik Malinbee,ECE,shaikmalinbee@mictech.edu.in,9154032417,pdf
+23H71A0451,Shaik Nair Ali,ECE,shaiknairali@mictech.edu.in,7989542393,pdf
+23H71A0452,Shaik Umair Mehadi,ECE,shaikumair@mictech.edu.in,8341576179,pdf
+23H71A0453,Simhadri Harika,ECE,simhadriharika@mictech.edu.in,9346882363,pdf
+23H71A0454,Sudireddy Kiran Pradeep,ECE,sudireddykiran@mictech.edu.in,6281189531,pdf
+23H71A0455,Tata Rohith,ECE,tatarohith@mictech.edu.in,9030513215,pdf
+23H71A0456,Thammineni Siva Poli Reddy,ECE,thamminenisiva@mictech.edu.in,9014088204,pdf
+23H71A0457,Trasula Lavanya,ECE,trasulalavanya@mictech.edu.in,9703183536,pdf
+23H71A0459,Vasantha Nanditha Chowdary,ECE,vasanthananditha@mictech.edu.in,8897873033,pdf
+23H71A0460,Velaga Pradeepthi,ECE,velagapradeepthi@mictech.edu.in,7036051662,pdf
+23H71A0461,Vemula Sirisha,ECE,vemulasirisha@mictech.edu.in,9848995787,pdf
+23H71A0462,Vemulapalli Hema Sujitha,ECE,vemulapallihema@mictech.edu.in,8688481875,pdf
+23H71A0463,Vissamsetti Vamsikrishna,ECE,vissamsettivamsi@mictech.edu.in,9951136610,pdf
+23H71A0464,Viswanadhapalli Gopi Krishna Sri,ECE,viswanadhapalligopi@mictech.edu.in,9391881165,pdf
+23H71A0465,Yaradeshi Nagarenuka,ECE,yaradeshinagarenuka@mictech.edu.in,9014097589,pdf
+23H71A0466,Abburi Venkata Tarun,ECE,abburivenkatatarun@mictech.edu.in,7396671761,pdf
+23H71A0467,Ambati Binesh Veera Venkata Satish,ECE,ambatibineshsatish@mictech.edu.in,9966872226,pdf
+23H71A0468,Annadanam Rama Lakshmi Haritha,ECE,annadanamharitha@mictech.edu.in,8688882934,pdf
+23H71A0469,Anumala Lakshmi Manasa,ECE,anumalamanasa@mictech.edu.in,9848409179,pdf
+23H71A0470,Badugu Dinesh Kumar,ECE,badugudinesh@mictech.edu.in,6300962714,pdf
+23H71A0471,Battula Jahnavi,ECE,battulajahnavi@mictech.edu.in,9618272929,pdf
+23H71A0472,Bitra Pushpasri,ECE,bitrapushpasri@mictech.edu.in,8919171933,pdf
+23H71A0473,Bojja Pavani,ECE,bojjapavani@mictech.edu.in,9885080491,pdf
+23H71A0474,Bolla Naveen Reddy,ECE,bollanaveen@mictech.edu.in,9398636665,pdf
+23H71A0475,Buchepalli Venkata Siva Reddy,ECE,buchepallisivareddy@mictech.edu.in,8309575761,pdf
+23H71A0476,Buddapu Hemarao,ECE,buddapuhemarao@mictech.edu.in,9692939544,pdf
+23H71A0478,Chenna Harshavardhan,ECE,chennaharsha@mictech.edu.in,9948577822,pdf
+23H71A0479,Chirukutla Hepsiba,ECE,chirukutlahepsiba@mictech.edu.in,9000852994,pdf
+23H71A0480,Chittem Jhansi Lakshmi,ECE,chittemjhansi@mictech.edu.in,9951786108,pdf
+23H71A0481,Chopparapu Tejasree,ECE,chopparaputejasri@mictech.edu.in,7993808403,pdf
+23H71A0482,Dakarapu Ayyappa Swamy,ECE,dakarapuayyappa@mictech.edu.in,9014263933,pdf
+23H71A0483,Dhulipudi Anusha,ECE,dhulipudianusha@mictech.edu.in,8978854790,pdf
+23H71A0484,Dogiparthi Krishna Sai Prasad,ECE,dogiparthikrishnasai@mictech.edu.in,8499963225,pdf
+23H71A0485,Gajula Teja Venkata Mallikarjunarao,ECE,gajulateja@mictech.edu.in,9866214819,pdf
+23H71A0486,Gorantla Manikanta,ECE,gorantlamanikanta@mictech.edu.in,7032370801,pdf
+23H71A0488,Gujjari Srinivas,ECE,gujjarisrinivas@mictech.edu.in,9949494654,pdf
+23H71A0489,Gujjula Chandu,ECE,gujjalachandu@mictech.edu.in,7730956919,pdf
+23H71A0490,Jaddu Murali Mohana Rao,ECE,jaddumuralimohana@mictech.edu.in,9014811775,pdf
+23H71A0491,Kalyanam Bhavya Sri,ECE,kalyanambhavya@mictech.edu.in,9951047126,pdf
+23H71A0493,Kanagala Maanasa,ECE,kanagalamaanasa@mictech.edu.in,9705085541,pdf
+23H71A0494,Kandimalla Preethi,ECE,kandimallapreethi@mictech.edu.in,7997916279,pdf
+23H71A0495,Karnati V N Hitesh Chandra Mouli,ECE,karnatihitesh@mictech.edu.in,9951854882,pdf
+23H71A0496,Kompilli Koteswara Rao,ECE,kompallikoteswara@mictech.edu.in,6305844218,pdf
+23H71A0497,Madipalli Gopi,ECE,madipalligopi@mictech.edu.in,9392044848,pdf
+23H71A0498,Mallikeswarapu Hari Krishna,ECE,mallikeswarapuharik@mictech.edu.in,6301276463,pdf
+23H71A04A1,Mathe Bhuvanesh,ECE,mathebhuvanesh@mictech.edu.in,7330976519,pdf
+23H71A04A2,Meda Mounika,ECE,medamounika@mictech.edu.in,9347354765,pdf
+23H71A04A3,Meesala Revathi,ECE,meesalarevathi@mictech.edu.in,8522057268,pdf
+23H71A04A5,Munnangi Naveen Kumar,ECE,munnanginaveen@mictech.edu.in,6305633312,pdf
+23H71A04A6,Nimmala Jithin Karthikesh,ECE,nimmalajithin@mictech.edu.in,8121631719,pdf
+23H71A04A7,Palleboyina Sriram,ECE,palleboyinasriram@mictech.edu.in,8309474779,pdf
+23H71A04A8,Parisapogu Nikhil Shyam,ECE,parisapogunikhil@mictech.edu.in,6281066285,pdf
+23H71A04A9,Pathan Saleema,ECE,pathansaleema@mictech.edu.in,9347762274,pdf
+23H71A04B0,Pendramoni Srilekha,ECE,pendramonisrilekha@mictech.edu.in,9177441793,pdf
+23H71A04B1,Puramsetti Ramya,ECE,puramsettiramya@mictech.edu.in,9542374113,pdf
+23H71A04B2,Rajavarapu Kesava Naga Mani Trinadh,ECE,rajavarapukesavanm@mictech.edu.in,8125911822,pdf
+23H71A04B3,Satti Naveen,ECE,sattinaveen@mictech.edu.in,6303568626,pdf
+23H71A04B4,Sattu Rishitha,ECE,satturishitha@mictech.edu.in,9912067282,pdf
+23H71A04B5,Shaik Faizan Ahmad,ECE,shaikfaizanahmad@mictech.edu.in,8328086009,pdf
+23H71A04B6,Shaik Hamina,ECE,shaikhamina@mictech.edu.in,8096072645,pdf
+23H71A04B7,Shaik Sameena,ECE,shaiksameena@mictech.edu.in,9849969347,pdf
+23H71A04B8,Suhana,ECE,suhana@mictech.edu.in,8333041608,pdf
+23H71A04B9,Tadepalli Devi Varshini,ECE,tadepallidevivarshini@mictech.edu.in,8096837676,pdf
+23H71A04C0,Tadepalli Durga Varshitha,ECE,tadepallivarshitha@mictech.edu.in,9347268736,pdf
+23H71A04C2,Uppathala Siva Rama Krishna,ECE,uppathalasivark@mictech.edu.in,9.19E+11,pdf
+23H71A04C3,Usa Bhuvaneswari,ECE,usabhuvaneswari@mictech.edu.in,9392844028,pdf
+23H71A04C5,Vemula Sunil,ECE,vemulasunil@mictech.edu.in,7036333001,pdf
+23H71A04C6,Vure Mercy,ECE,vuremercy@mictech.edu.in,8247335241,pdf
+23H71A04C7,Akarapu Prasanna Kumari,ECE,akarapuprasanna@mictech.edu.in,7075037465,pdf
+23H71A04C8,Annapureddy Yuvarani,ECE,annapureddyyuvarani@mictech.edu.in,9553683714,pdf
+23H71A04C9,Atchyutuni Venkata Sai Poornima Mydhili,ECE,atchyutunimydhili@mictech.edu.in,8977531005,pdf
+23H71A04D0,Avvaru Yaswanth Sri,ECE,avvaruyaswanth@mictech.edu.in,9985238415,pdf
+23H71A04D1,Badisa Sai Divya,ECE,badisasaidivya@mictech.edu.in,9381493238,pdf
+23H71A04D2,Balaga Lokanadham,ECE,balagalokanadham@mictech.edu.in,9908973624,pdf
+23H71A04D3,Battula Dileep Kumar,ECE,battuladillep@mictech.edu.in,9381748612,pdf
+23H71A04D4,Bhimuni Sai Guru Charan,ECE,bhimunigurucharan@mictech.edu.in,8374542359,pdf
+23H71A04D5,Bommisetti Priyanka,ECE,bommisettipriyanka@mictech.edu.in,9989528785,pdf
+23H71A04D6,Borigorla Lakshmi Kumari,ECE,borigorlalakshmikumari@mictech.edu.in,7569034477,pdf
+23H71A04D7,Chava Sravani,ECE,chavasravani@mictech.edu.in,6301412754,pdf
+23H71A04D8,Dompaka Devisri,ECE,dompakadevisri@mictech.edu.in,9989497988,pdf
+23H71A04D9,Eerla Praveen Kumar,ECE,eerlapraveen@mictech.edu.in,9550779229,pdf
+23H71A04E1,Garike Anusha,ECE,garikeanusha@mictech.edu.in,7569637429,pdf
+23H71A04E2,Gogi Reddy Harini,ECE,gogireddyharini@mictech.edu.in,9014545452,pdf
+23H71A04E3,Javisetty Gopaiah,ECE,javisettygopaiah@mictech.edu.in,6304005263,pdf
+23H71A04E4,Kakunuri Koti Reddy,ECE,kakanurikotireddy@mictech.edu.in,9912325848,pdf
+23H71A04E6,Kodipilla Anusha,ECE,kodipillaanusha@mictech.edu.in,7396512698,pdf
+23H71A04E7,Kokkiligadda Charan Sai,ECE,kokkilagaddacharansai@mictech.edu.in,9949334119,pdf
+23H71A04E9,Kondeti Mani Kumar,ECE,kondetimanikumar@mictech.edu.in,6281457347,pdf
+23H71A04F0,Kota Mahesh,ECE,kotamahesh@mictech.edu.in,9849243267,pdf
+23H71A04F1,Kothapalli Srinivas,ECE,kothapallisrinivas@mictech.edu.in,7732045335,pdf
+23H71A04F2,Kuniganti Bhanu Prakash,ECE,kunigantibprakash@mictech.edu.in,9948188615,pdf
+23H71A04F3,Kurakula Yogitha,ECE,kurakulayogitha@mictech.edu.in,7095497716,pdf
+23H71A04F4,Maddiguntla Eswararao,ECE,maddiguntlaeswararao@mictech.edu.in,8328164271,pdf
+23H71A04F5,Mecharla Revathi,ECE,mecharlarevathi@mictech.edu.in,9640116343,pdf
+23H71A04F6,Mendem Rupendra,ECE,mendemrupendra@mictech.edu.in,7095679248,pdf
+23H71A04F7,Mittapalli Tejasri,ECE,mittapallitejasri@mictech.edu.in,6305181716,pdf
+23H71A04F8,Munagoti Satheesh,ECE,munagotisatish@mictech.edu.in,7780608787,pdf
+23H71A04F9,Muthanapalli Hemanth Nagasai,ECE,muthanapallihemanth@mictech.edu.in,9182975956,pdf
+23H71A04G0,Muthavarapu Vinay Kumar,ECE,muthavarapuvinay@mictech.edu.in,9381762131,pdf
+23H71A04G1,Muvva Priyanka,ECE,muvvapriyanka@mictech.edu.in,9963274271,pdf
+23H71A04G3,Namburi Manikanta,ECE,namburimanikanta@mictech.edu.in,9515618326,pdf
+23H71A04G4,Nuthalapati Manish Kumar,ECE,nuthalapatimanish@mictech.edu.in,8179053735,pdf
+23H71A04G5,Padigala Karuna,ECE,pagidalakaruna@mictech.edu.in,9849422309,pdf
+23H71A04G6,Perna Naresh,ECE,pernanaresh@mictech.edu.in,6304907879,pdf
+23H71A04G7,Prasadapu Sriharinath,ECE,prasadapuharinadh@mictech.edu.in,9396883770,pdf
+23H71A04G8,Rachakonda Lakshmaiah,ECE,rachakondalakshmaiah@mictech.edu.in,6305871006,pdf
+23H71A04G9,Sanikommu Udaya Kumar Reddy,ECE,sanikommuudaykumar@mictech.edu.in,8008482766,pdf
+23H71A04H0,Seelavalasa Lakshmana Rao,ECE,seelavalasalakshmanarao@mictech.edu.in,9704899229,pdf
+23H71A04H1,Shaik Irfan,ECE,shaikirfan@mictech.edu.in,7569090757,pdf
+23H71A04H2,Shaik Karimunnisa,ECE,shaikkarimunnisa@mictech.edu.in,9182166405,pdf
+23H71A04H3,Shaik Lal Bee,ECE,shaiklalbee@mictech.edu.in,9381426092,pdf
+23H71A04H4,Shaik Munnvar,ECE,shaikmunnvar@mictech.edu.in,6304843436,pdf
+23H71A04H5,Sheelankula Parameswara Rao,ECE,sheelankulaparameswararao@mictech.edu.in,8367065137,pdf
+23H71A04H6,Sirivella Tagore Ayyappa Naidu,ECE,sirivellatagore@mictech.edu.in,7036893699,pdf
+23H71A04H7,Sonnasogada Harsha Vardhan,ECE,sonnasogadaharsha@mictech.edu.in,6281978383,pdf
+23H71A04H8,Tammisetty Madhu Sri,ECE,tammisettymadhusri@mictech.edu.in,9392875211,pdf
+23H71A04H9,Thatha Lakshmi Bhavani,ECE,thathalakshmibhavani@mictech.edu.in,9398221208,pdf
+23H71A04I0,Thommandru Raju,ECE,thommandruraju@mictech.edu.in,7993761255,pdf
+23H71A04I1,Thota Padmaja,ECE,thotapadmaja@mictech.edu.in,7659884122,pdf
+23H71A04I2,Thumati Mounika,ECE,thumatimounika@mictech.edu.in,9182445441,pdf
+23H71A04I3,Varikuti Suma,ECE,varikutisuma@mictech.edu.in,9494627244,pdf
+23H71A04I4,Varla Raja,ECE,varlaraja@mictech.edu.in,9848496485,pdf
+23H71A04I5,Namburu Chaitanya,ECE,nambarichaitanya@mictech.edu.in,7729086234,pdf
+23H71A0501,Akumalla Varshitha,CSE,akumallavarshitha@mictech.edu.in,6303330550,pdf
+23H71A0502,Bachala Kavitha,CSE,bachalakavitha@mictech.edu.in,8712347610,pdf
+23H71A0503,Bandiboyana Dhanesh,CSE,bandiboyanadhanesh@mictech.edu.in,9848976350,pdf
+23H71A0504,Basava Keerthi,CSE,basavakeerthi@mictech.edu.in,7207501629,pdf
+23H71A0505,Budharapu Tirumala Vyshnavi,CSE,budhavaraputirumala@mictech.edu.in,6302383472,pdf
+23H71A0507,Cherukuri Yogendra Sai,CSE,cherukuriyogendra@mictech.edu.in,9030134632,pdf
+23H71A0508,Chinnam Nikhil Sarkar,CSE,chinnamnikhil@mictech.edu.in,7207290169,pdf
+23H71A0509,Chinta Deepthi Sri,CSE,chintadeepthi@mictech.edu.in,8341412243,pdf
+23H71A0510,Chintapalli Sri Lakshmi,CSE,chintapallisrilakshmi@mictech.edu.in,7075257928,pdf
+23H71A0511,Chirumamilla Avinash,CSE,chirumamillaavinash@mictech.edu.in,9392881559,pdf
+23H71A0512,Damarla Teja,CSE,damarlateja@mictech.edu.in,6309371649,pdf
+23H71A0513,Dodleti Sri Aasritha,CSE,dodletiaasritha@mictech.edu.in,9154751255,pdf
+23H71A0514,Dodleti Sri Akshitha,CSE,dodletiakshitha@mictech.edu.in,9154751255,pdf
+23H71A0515,Doguparthi Lakshmi Narasimha Sai Nived,CSE,doguparthilakshmi@mictech.edu.in,9398440352,pdf
+23H71A0516,Eapuri Kedarnath,CSE,eapurikedarnath@mictech.edu.in,9542058715,pdf
+23H71A0517,Ganapaneni Charitha Sri,CSE,ganapanenicharitha@mictech.edu.in,7207460609,pdf
+23H71A0518,Gangisetty Zaphaniah,CSE,gangisettyzaphaniah@mictech.edu.in,7093968264,pdf
+23H71A0519,Goli Siva Naga Durga,CSE,golisiva@mictech.edu.in,9059562006,pdf
+23H71A0520,Gunda Deepika,CSE,gundadeepika@mictech.edu.in,9398997280,pdf
+23H71A0521,Gutla Srinivas,CSE,gutlasrinivas@mictech.edu.in,9392991479,pdf
+23H71A0522,Javisetty Anusha,CSE,javisettyanusha@mictech.edu.in,8019199614,pdf
+23H71A0523,Kadali Sai Lohitha,CSE,kadalisailohitha@mictech.edu.in,8008683083,pdf
+23H71A0526,Kamineni Dharani Sree,CSE,kaminenidharani@mictech.edu.in,6304649242,pdf
+23H71A0527,Koteru Sravya,CSE,koterusravya@mictech.edu.in,9989433025,pdf
+23H71A0528,Kotte Vamsi Mohan,CSE,kottevamsi@mictech.edu.in,8977345659,pdf
+23H71A0529,Kuraganti Sumathi,CSE,kuragantisumathi@mictech.edu.in,9676415936,pdf
+23H71A0530,Malla Lavanya,CSE,mallalavanya@mictech.edu.in,7207993785,pdf
+23H71A0531,Mamillapalli Akshaya,CSE,mamillapalliakshaya@mictech.edu.in,9985747999,pdf
+23H71A0532,Matta Akhil,CSE,mattaakhil@mictech.edu.in,6304169626,pdf
+23H71A0533,Mudamanchu Venkatakrishna,CSE,mudamanchuvenkatakrishna@mictech.edu.in,8074899875,pdf
+23H71A0534,Mummadi Manohar,CSE,mummadimanohar@mictech.edu.in,8019281727,pdf
+23H71A0535,Nakka Sujitha,CSE,nakkasujitha@mictech.edu.in,6281361906,pdf
+23H71A0536,Nallapati Yamini,CSE,nallapatiyamini@mictech.edu.in,6302141151,pdf
+23H71A0537,Papani Tarun Kumar,CSE,papanitarun@mictech.edu.in,6305969155,pdf
+23H71A0538,Parasa Sujan Rupendra,CSE,parasasujan@mictech.edu.in,7386163186,pdf
+23H71A0539,Pasam Prasanna,CSE,pasamprasanna@mictech.edu.in,8885318535,pdf
+23H71A0540,Peddi Poojitha,CSE,peddipoojitha@mictech.edu.in,6303649911,pdf
+23H71A0541,Penna Naga Tejaswi,CSE,pennanagatejaswi@mictech.edu.in,9032147208,pdf
+23H71A0543,Peyyela Lolek,CSE,peyyelalolek@mictech.edu.in,8328061392,pdf
+23H71A0544,Polisetty Manasa,CSE,polisettymanasa@mictech.edu.in,9030574510,pdf
+23H71A0545,Poojitha Posani,CSE,poojithaposani@mictech.edu.in,8247093147,pdf
+23H71A0546,Pothula Navya Sree,CSE,pothulanavya@mictech.edu.in,7780151102,pdf
+23H71A0547,Puthi Pavani,CSE,puthipavani@mictech.edu.in,7036593598,pdf
+23H71A0548,Seelamneni Manohar,CSE,seelamnenimanohar@mictech.edu.in,7207782440,pdf
+23H71A0549,Shaik Asif,CSE,shaikasif@mictech.edu.in,8639513040,pdf
+23H71A0550,Shaik Azmida Begum,CSE,shaikazmida@mictech.edu.in,9666818245,pdf
+23H71A0551,Shaik Hazeera,CSE,shaikhazeera@mictech.edu.in,6309441015,pdf
+23H71A0552,Shaik Jameela,CSE,shaikjameela@mictech.edu.in,9494897695,pdf
+23H71A0553,Shaik Salma,CSE,shaiksalma@mictech.edu.in,6281922551,pdf
+23H71A0554,Shaik Sharmila,CSE,shaiksharmila@mictech.edu.in,9704366437,pdf
+23H71A0555,Simhadri Manoj Raj,CSE,simhadrimanoj@mictech.edu.in,9281423325,pdf
+23H71A0556,Sriram Teja Sree,CSE,sriramteja@mictech.edu.in,7032640788,pdf
+23H71A0557,Thammisetti Padmavathi,CSE,thammisettipadmavathi@mictech.edu.in,9182374407,pdf
+23H71A0558,Thota Kesava,CSE,thotakesava@mictech.edu.in,7386341451,pdf
+23H71A0559,Vaikuntapu Tejaswini,CSE,vaikuntaputejaswini@mictech.edu.in,9014849234,pdf
+23H71A0560,Vutla Praveen Naga Kumar,CSE,vutlapraveen@mictech.edu.in,6281575738,pdf
+23H71A0561,Yandrapalli Mansha,CSE,yandrapallimansha@mictech.edu.in,9398155300,pdf
+23H71A0562,Yarragunta Naga Sahithi,CSE,yarraguntanagasahithi@mictech.edu.in,9390441145,pdf
+23H71A0563,Ammu Konduru,CSE,ammukonduru@mictech.edu.in,8143737995,pdf
+23H71A0564,Anaparthi Kanaka Rathna Karunya,CSE,sarniaparthikarunya@mictech.edu.in,8333977343,pdf
+23H71A0565,Arepalli Vishal,CSE,arepallivishal@mictech.edu.in,9.67E+09,pdf
+23H71A0566,Balamala Varun,CSE,balamalavarun@mictech.edu.in,9618602464,pdf
+23H71A0567,Bandaru Pranitha,CSE,bandarupranitha@mictech.edu.in,9346477210,pdf
+23H71A0568,Bande Hema Swarup,CSE,bandehema@mictech.edu.in,9515782579,pdf
+23H71A0569,Banka Meghana,CSE,bankameghana@mictech.edu.in,7893660669,pdf
+23H71A0570,Bollepogu Vamsi,CSE,bollepoguvamsi@mictech.edu.in,9392999684,pdf
+23H71A0571,Chaganti Vamsilakshmi,CSE,chagantivamsi@mictech.edu.in,8341544526,pdf
+23H71A0572,Chalapati Padma Priya,CSE,chalapatipadma@mictech.edu.in,9391476522,pdf
+23H71A0573,Chittiprolu Bhavya Sree,CSE,chittiprolubhavya@mictech.edu.in,9908290107,pdf
+23H71A0574,Chitturi Gouri Satya Sai Deepika,CSE,chitturigouri@mictech.edu.in,7569755596,pdf
+23H71A0575,Dontiboina Mokshyagna Yadav,CSE,dontiboinamokshyagna@mictech.edu.in,9281413369,pdf
+23H71A0576,Evuri Vyshnavi,CSE,evurivyshnavi@mictech.edu.in,7989362760,pdf
+23H71A0578,Gojja Noshini,CSE,gojjanoshini@mictech.edu.in,9032859877,pdf
+23H71A0579,Gudipati Sai Kumar,CSE,gudipatisaikumar@mictech.edu.in,9505714579,pdf
+23H71A0581,Gunja Sri Kavya,CSE,gunjasrikavya@mictech.edu.in,7569210866,pdf
+23H71A0582,Gutha Jyotsna Sai,CSE,guthajyotsna@mictech.edu.in,8688696015,pdf
+23H71A0583,Jonnalagadda Yaswanth Sai,CSE,jonnalagaddayaswanth@mictech.edu.in,9701757253,pdf
+23H71A0584,Kadupugotla Nithin,CSE,kadupugotlanithin@mictech.edu.in,8885463996,pdf
+23H71A0585,Kakulapati Neelima,CSE,kakulapatineelima@mictech.edu.in,6281969445,pdf
+23H71A0586,Kota Prasanna,CSE,kotaprasanna@mictech.edu.in,9182664328,pdf
+23H71A0587,Mamidi Jaya Sai Naga Jithendra,CSE,mamidijayajithendra@mictech.edu.in,8074640031,pdf
+23H71A0588,Marisetty Abhinaya,CSE,marisettyabhinaya@mictech.edu.in,7674952122,pdf
+23H71A0589,Mittapalli Harika,CSE,mittapalliharika@mictech.edu.in,9347225660,pdf
+23H71A0590,Mogali Lokesh,CSE,mogalilokesh@mictech.edu.in,6300933089,pdf
+23H71A0591,Nayudu Naga Teja Varma,CSE,nayudutejavarma@mictech.edu.in,6300932235,pdf
+23H71A0592,Nayudu Somendra Sai,CSE,nayudusomendra@mictech.edu.in,9949397319,pdf
+23H71A0593,Ogireddy Padmavathi,CSE,ogireddypadmavathi@mictech.edu.in,8341569533,pdf
+23H71A0594,Pallapati Vamsi,CSE,pallapativamsi@mictech.edu.in,8019594063,pdf
+23H71A0595,Panyam Nandhish Sharma,CSE,panyamnandhish@mictech.edu.in,8790218518,pdf
+23H71A0596,Paramkusam Srilasyapriya,CSE,paramkusamlasyapriya@mictech.edu.in,9908524033,pdf
+23H71A0597,Parepalli Naga Bhavya Sri,CSE,parepallinagabhavya@mictech.edu.in,9182128535,pdf
+23H71A0598,Pasupulati Bhargava Siva Satyanarayana,CSE,pasupulatibhargava@mictech.edu.in,6.31E+09,pdf
+23H71A0599,Patapanchala Sai Ganesh,CSE,patapanchalasaiganesh@mictech.edu.in,8367668329,pdf
+23H71A05A0,Patnam Sirisha,CSE,patnamsirisha@mictech.edu.in,7995508019,pdf
+23H71A05A1,Pattan Tasneem,CSE,pattantasneem@mictech.edu.in,8019534589,pdf
+23H71A05A2,Pavuluri Sri Deekshitha,CSE,pavulurideekshitha@mictech.edu.in,7981185341,pdf
+23H71A05A3,Ponnekanti Loharika,CSE,ponnekantiloharika@mictech.edu.in,9381026571,pdf
+23H71A05A4,Prathipati Mano Ramya,CSE,prathipatimano@mictech.edu.in,7386165969,pdf
+23H71A05A5,Pulikollu Sujith Kumar,CSE,pulikollusujith@mictech.edu.in,6.31E+09,pdf
+23H71A05A6,Ramavath Jaswanthi,CSE,ramavathjaswanthi@mictech.edu.in,9381510047,pdf
+23H71A05A7,Ravuri Manoj Kumar,CSE,ravurimanoj@mictech.edu.in,8074849023,pdf
+23H71A05A8,Rayana Priyadarsini,CSE,rayanapriyadarsini@mictech.edu.in,8712213977,pdf
+23H71A05A9,Sanchula Harsha Vardhan,CSE,sanchulaharsha@mictech.edu.in,7.42E+09,pdf
+23H71A05B0,Sangepu Trinitha,CSE,sangeputrinitha@mictech.edu.in,9182301938,pdf
+23H71A05B2,Shaik Malinsheema,CSE,shaikmalinsheema@mictech.edu.in,9110717883,pdf
+23H71A05B3,Shaik Naseem,CSE,shaiknaseem@mictech.edu.in,7989500341,pdf
+23H71A05B4,Uppu Teja Sai,CSE,upputeja@mictech.edu.in,6305309113,pdf
+23H71A05B5,Vadavalli Vijaya Mani,CSE,vadavallivijaya@mictech.edu.in,6305893353,pdf
+23H71A05B6,Vekanuru Bindu Surekha,CSE,vekanurubindu@mictech.edu.in,9550112949,pdf
+23H71A05B7,Velagaleti Navya,CSE,velagaletinavya@mictech.edu.in,7075495807,pdf
+23H71A05B8,Velpula Priyanka,CSE,velpulapriyanka@mictech.edu.in,9014319380,pdf
+23H71A05B9,Vempada Harsha Vardhan,CSE,vempadaharsha@mictech.edu.in,8143329983,pdf
+23H71A05C0,Vunnam Amulya,CSE,vunnamamulya@mictech.edu.in,8309635109,pdf
+23H71A05C1,Yalla Venkata Vamsi Sagar,CSE,yallavenkata@mictech.edu.in,9490186878,pdf
+23H71A05C2,Yandrapalli Jaswanth,CSE,yandrapallijaswanth@mictech.edu.in,9666243899,pdf
+23H71A05C3,Anaparthi Srija,CSE,anaparthisrija@mictech.edu.in,9030804080,pdf
+23H71A05C4,Badhineni Chenchu Lakshmi,CSE,badhinenilakshmi@mictech.edu.in,6309423727,pdf
+23H71A05C5,Bandla Venkata Krishna,CSE,bandlavenkatakrishna@mictech.edu.in,9391631881,pdf
+23H71A05C6,Bhupathi Uma Sankar,CSE,bhupathiumasankar@mictech.edu.in,9505937400,pdf
+23H71A05C7,Bogineni Vamsi,CSE,boginenivamsi@mictech.edu.in,7207075473,pdf
+23H71A05C8,Burre Chandrika,CSE,burrechandrika@mictech.edu.in,8341177127,pdf
+23H71A05C9,Burugula Kowndinya Sri,CSE,bugurlakowndinya@mictech.edu.in,9492526352,pdf
+23H71A05D0,Buska Pardha Yaswanth,CSE,pardhayaswanth@mictech.edu.in,6302193984,pdf
+23H71A05D1,Buska Ramanjaneyulu,CSE,buskaramanjaneyulu@mictech.edu.in,9502697595,pdf
+23H71A05D2,Chakka Phani Tejaswini,CSE,chakkaphani@mictech.edu.in,9177926196,pdf
+23H71A05D3,Chaladi Baby Kamala,CSE,chaladibaby@mictech.edu.in,8074403422,pdf
+23H71A05D4,Chalamala Bikshamaiah,CSE,chalamalabikshamaiah@mictech.edu.in,9182229362,pdf
+23H71A05D5,Chapala Teja,CSE,chapalateja@mictech.edu.in,8341754646,pdf
+23H71A05D6,Chippala Venkata Santhosh,CSE,chippalavenkatasanthosh@mictech.edu.in,8179759942,pdf
+23H71A05D7,Chowdavarapu Srinidhi,CSE,chowdavarapusrinidhi@mictech.edu.in,7995764651,pdf
+23H71A05D8,Degala Jagan,CSE,degalajagan@mictech.edu.in,8341500736,pdf
+23H71A05D9,Duduku Varun Kumar,CSE,dudukuvarun@mictech.edu.in,9390573055,pdf
+23H71A05E0,Gadamsetty Sai Tanmayi,CSE,gadamsettytanmayi@mictech.edu.in,7013166922,pdf
+23H71A05E1,Gajvalli Chennakesavarao,CSE,gajvallichennakesavarao@mictech.edu.in,6300005981,pdf
+23H71A05E2,Gangala Padma,CSE,gangalapadma@mictech.edu.in,7569450918,pdf
+23H71A05E3,Garapati Madhuri,CSE,garapatimadhuri@mictech.edu.in,8522028489,pdf
+23H71A05E4,Gogulamudi Praneeth,CSE,gogulamudipraneeth@mictech.edu.in,7815893265,pdf
+23H71A05E5,Gopa Vishnavi,CSE,gopavishnavi@mictech.edu.in,7032140175,pdf
+23H71A05E6,Gummithi Hussain Reddy,CSE,gummithihussian@mictech.edu.in,9391105793,pdf
+23H71A05E7,Gunda Ramsivateja,CSE,gundasivateja@mictech.edu.in,9505885545,pdf
+23H71A05E8,Kalava Abhishek,CSE,kalavaabhishek@mictech.edu.in,8688944688,pdf
+23H71A05E9,Kanagala Sai Venkata Naga Pradee,CSE,pkanagalanagapradeep@mictech.edu.in,9912197594,pdf
+23H71A05F0,Kommera Nanditha Reddy,CSE,kommerananditha@mictech.edu.in,6302189198,pdf
+23H71A05F1,Kopuri Triveni,CSE,kopuritriveni@mictech.edu.in,6301735476,pdf
+23H71A05F2,Kotapati Yashna Chowdary,CSE,kotapatiyashna@mictech.edu.in,9160938236,pdf
+23H71A05F3,Mannam Deepthi Priyadarsani,CSE,mannamdeepthi@mictech.edu.in,7780561168,pdf
+23H71A05F4,Marri Keerthi,CSE,marrikeerthi@mictech.edu.in,9502105386,pdf
+23H71A05F5,Mulla Aaliya Husna,CSE,mullaaaliyahusna@mictech.edu.in,9392917337,pdf
+23H71A05F6,Nadakuduru Pavan Kumar,CSE,nadakudurupavan@mictech.edu.in,9182824470,pdf
+23H71A05F7,Nethula Srilakshmi,CSE,nethulasrilakshmi@mictech.edu.in,8639514459,pdf
+23H71A05F8,Nunna Naga Swathi,CSE,nunnanagaswathi@mictech.edu.in,8522843523,pdf
+23H71A05F9,Pasupuleti Harika,CSE,pasupuletiharika@mictech.edu.in,6305283643,pdf
+23H71A05G0,Pillalamarri Chandana Teja,CSE,pillalamarrichandana@mictech.edu.in,7731087994,pdf
+23H71A05G1,Pilli Navyasri,CSE,pillinavyasri@mictech.edu.in,6303936778,pdf
+23H71A05G2,Pinniboyina Praveen,CSE,pinniboyinapraveen@mictech.edu.in,8897264085,pdf
+23H71A05G3,Podalakuru Pavan Kumar,CSE,podalakurupavan@mictech.edu.in,7337588480,pdf
+23H71A05G4,Pulicharla Venkata Nivas,CSE,pulicharlanivas@mictech.edu.in,9515599275,pdf
+23H71A05G5,Rayalla Mano Bhavana,CSE,rayallamanobhavana@mictech.edu.in,8639509585,pdf
+23H71A05G6,Sabhavathula Manogna,CSE,sabhavathulamanogna@mictech.edu.in,7013655615,pdf
+23H71A05G7,Sala Chanti Sai Kumar,CSE,salachanti@mictech.edu.in,9381379123,pdf
+23H71A05G8,Shaik Baji,CSE,shaikbaji@mictech.edu.in,9959786288,pdf
+23H71A05G9,Shaik Imamunnisa,CSE,shaikimamunnisa@mictech.edu.in,7842496059,pdf
+23H71A05H0,Shaik Imran,CSE,shaikimran@mictech.edu.in,9347821439,pdf
+23H71A05H1,Sunkeswaram Venkata Lakshman,CSE,sunkeswaramlakshman@mictech.edu.in,6281719198,pdf
+23H71A05H2,Tammina Geetheswar,CSE,tamminageetheswar@mictech.edu.in,9063763634,pdf
+23H71A05H3,Thammineni Venkata Siva Reddy,CSE,thamminenisivareddy@mictech.edu.in,8019948036,pdf
+23H71A05H4,Thota Kowshik,CSE,thotakowshik@mictech.edu.in,8978996414,pdf
+23H71A05H5,Vemireddy Poojitha Reddy,CSE,vemireddypoojitha@mictech.edu.in,9392827609,pdf
+23H71A05H6,Venna Ganesh,CSE,vennaganesh@mictech.edu.in,8019956691,pdf
+23H71A05H7,Vissarapu Likhitendra,CSE,vissarapulikhitendra@mictech.edu.in,7569704889,pdf
+23H71A05H8,Vootla Sindhu,CSE,vootlasindhu@mictech.edu.in,7842663723,pdf
+23H71A05H9,Yarlagadda Kowshik,CSE,yarlagaddakowshik@mictech.edu.in,9391077501,pdf
+23H71A05I0,Yarramreddy Pramod,CSE,yarramreddypramod@mictech.edu.in,7673975675,pdf
+23H71A05I2,Shaik MD. Khasim,CSE,mohammadkhasim@mictech.edu.in,6302620143,pdf
+23H71A05I4,Chalamala Dhana Lakshmi,CSE,chalamaladhanalakshmi@mictech.edu.in,8919796272,pdf
+23H71A05I5,Thumati Suma,CSE,thumatisuma@mictech.edu.in,9346726114,pdf
+23H71A1201,Arasavilli Ratna Reethika,IT,arasivallirreethika@mictech.edu.in,9949505289,pdf
+23H71A1202,Baddigam Snehalata Reddy,IT,baddigamsnehalatha@mictech.edu.in,8367012239,pdf
+23H71A1203,BADITHA CHANDU,IT,badithachandu@mictech.edu.in,7670897274,pdf
+23H71A1205,Bollam Siva Ganesh,IT,bollamsivaganesh@mictech.edu.in,9381661273,pdf
+23H71A1206,BURRI RAJ KUMAR,IT,burrirajkumar@mictech.edu.in,8897139965,pdf
+23H71A1207,Busupalli sai Deepika,IT,busupallisdeepika@mictech.edu.in,9398778310,pdf
+23H71A1208,Challa Ratna Bhushan,IT,challaratnabhushan@mictech.edu.in,7989909629,pdf
+23H71A1209,CHUNCHU SRI NAGA NAVA DEEPA,IT,chunchusnnavadeepa@mictech.edu.in,9182420487,pdf
+23H71A1210,DASARI RANJITH KUMAR,IT,dasariranjith@mictech.edu.in,9490939057,pdf
+23H71A1211,Dasari Sri Harsha,IT,dasarisriharsha@mictech.edu.in,8919028505,pdf
+23H71A1212,Gangisetty venkata akhila,IT,gangisettyvakhila@mictech.edu.in,91210 77282,pdf
+23H71A1213,Ghanta Dola Siva Shankar,IT,ghantadolasiva@mictech.edu.in,7382237341,pdf
+23H71A1214,GOLLAMANDALA RADHAKRISHNA,IT,gollamandalaradhakrishna@mictech.edu.in,8247018324,pdf
+23H71A1215,GONDELA REVATHI,IT,gondelarevathi@mictech.edu.in,7032875867,pdf
+23H71A1216,Gowravarapu.Susmitha,IT,gowravarapususmitha@mictech.edu.in,9182837995,pdf
+23H71A1217,Guduru karthik,IT,gudurukarthik@mictech.edu.in,9441592624,pdf
+23H71A1218,GURRALA SANTOSH REDDY,IT,gurralasantosh@mictech.edu.in,6304568073,pdf
+23H71A1219,GURRAM VIDWATH,IT,gurramvidwath@mictech.edu.in,9515311136,pdf
+23H71A1220,PAUL JONATHAN KAKANI,IT,kakanipaulj@mictech.edu.in,9676103385,pdf
+23H71A1221,KALAVA VENKATESWARARAO,IT,kalavavenkateswara@mictech.edu.in,8897649266,pdf
+23H71A1222,Kallam Nitin Reddy,IT,kallamnitin@mictech.edu.in,9959661619,pdf
+23H71A1223,KANCHARLA VENKATA MAHESH BABU,IT,kancharlavmahesh@mictech.edu.in,6302381325,pdf
+23H71A1224,KANNA RAMA RAJU,IT,kannarama@mictech.edu.in,9666928247,pdf
+23H71A1225,KANNURI DHANU VENKATESH,IT,kannuridvenkatesh@mictech.edu.in,9676268056,pdf
+23H71A1226,KATTA JASWANTH KUMAR,IT,kattajaswanth@mictech.edu.in,9553490813,pdf
+23H71A1227,Sri Chaitanya School kankipdau,IT,kodeboinabraghavendra@mictech.edu.in,9032344925,pdf
+23H71A1228,KOKKILIGADDA MANOJ,IT,kokkiligaddamanoj@mictech.edu.in,7981069986,pdf
+23H71A1229,KORIKANA LAKSHMI SRAVANTHI,IT,korikanalsravanthi@mictech.edu.in,9392024844,pdf
+23H71A1230,Korivipati karishma,IT,korivipatikarishma@mictech.edu.in,7032599208,pdf
+23H71A1231,Kuraganti.SaiGowtham,IT,kuragantisaigowtham@mictech.edu.in,9182050671,pdf
+23H71A1232,Madasu maneesha,IT,madasumaneesha@mictech.edu.in,7032459155,pdf
+23H71A1233,Maganti Kranthi Priya,IT,magantikranthi@mictech.edu.in,8341066291,pdf
+23H71A1234,MAGANTI LIKHITHA,IT,magantilikhitha@mictech.edu.in,7670921113,pdf
+23H71A1235,Mettela mahitha,IT,mettelamahitha@mictech.edu.in,9100697945,pdf
+23H71A1236,Myla sivateja,IT,mylasivateja@mictech.edu.in,6301553296,pdf
+23H71A1237,NADIMPALLI GOPICHANDU,IT,nadimpalligopichandu@mictech.edu.in,9398858784,pdf
+23H71A1239,NITYA SREE TAMMINA,IT,nityastammina@mictech.edu.in,7815822129,pdf
+23H71A1240,PAGADAM GOPI CHAND,IT,pagadamgopi@mictech.edu.in,9553358408,pdf
+23H71A1241,PASUPULETI BHAVANI SHANKAR,IT,pasupuletibshankar@mictech.edu.in,7331184324,pdf
+23H71A1242,PEETHA YAMINI KRISHNA,IT,peethayamini@mictech.edu.in,8977530663,pdf
+23H71A1243,Pilla Sravan Jyothi Swaroop,IT,pillasjswaroop@mictech.edu.in,6303003539,pdf
+23H71A1244,Poralla Harsha Vardhan,IT,porallaharsha@mictech.edu.in,9381986625,pdf
+23H71A1245,Potti Pooja sri lakshmi bhavani,IT,pottipoojasri@mictech.edu.in,9381003488,pdf
+23H71A1246,PRATHIPATI SATHWIKA,IT,prathipatisathwika@mictech.edu.in,8019364565,pdf
+23H71A1247,Puthi Harin Madhavan reddy,IT,harinmadhavan@mictech.edu.in,7386749237,pdf
+23H71A1248,Ravulapalli Narendra,IT,ravulapallinarendra@mictech.edu.in,7997485823,pdf
+23H71A1249,Sampasala Rashmitha,IT,sampasalarashmitha@mictech.edu.in,9391287965,pdf
+23H71A1250,Sayed Saibbi,IT,sayedsaibbi@mictech.edu.in,8019942588,pdf
+23H71A1251,SHAIK GAYATHRI,IT,shaikgayathri@mictech.edu.in,6303651638,pdf
+23H71A1252,Shaik issaq,IT,shaikissaq@mictech.edu.in,9014219629,pdf
+23H71A1253,SHAIK.SADIK,IT,shaiksadik@mictech.edu.in,9182991978,pdf
+23H71A1254,SHAKHAMUDI VASUNDHARA,IT,shakhamudivasundhara@mictech.edu.in,9392583782,pdf
+23H71A1255,Sompogu Bannu,IT,sompogubannu@mictech.edu.in,7815948119,pdf
+23H71A1256,Sura Sai charan,IT,saicharansura@mictech.edu.in,8341244316,pdf
+23H71A1257,Tammina Karthik,IT,tamminakarthik@mictech.edu.in,9247713819,pdf
+23H71A1258,Thathineni Raghu Ram,IT,tathineniraghuram@mictech.edu.in,8125880433,pdf
+23H71A1259,THALLAPUREDDY NAGA RAJESH REDDY,IT,thallapureddynrajesh@mictech.edu.in,9392097973,pdf
+23H71A1260,Thallapureddy Navya Sri,IT,thallapureddynavyasri@mictech.edu.in,8008728849,pdf
+23H71A1261,Vasireddy Sujitha,IT,vasireddysujitha@mictech.edu.in,8143899392,pdf
+23H71A1262,VELLANKI KUMARI,IT,vellankikumari@mictech.edu.in,6302422572,pdf
+23H71A1263,Velpula Nova,IT,velpulanova@mictech.edu.in,9347691216,pdf
+23H71A1264,Yalamanchi Divya Sree,IT,yalamanchidivya@mictech.edu.in,9063144344,pdf
+23H71A1265,Yarraguntla Reshma,IT,yarraguntlareshma@mictech.edu.in,8897352709,pdf
+23H71A1266,YENUGULA NAVYA SREE,IT,yenugulanavyasree@mictech.edu.in,8309843937,pdf
+23H71A1267,Adusumalli Bharath Kumar,IT,adusumallibharat@mictech.edu.in,8121125364,pdf
+23H71A1268,Allaparthi Hema Naga Sri,IT,allaparthihemans@mictech.edu.in,8712132656,pdf
+23H71A1270,Ananthu Nageswari,IT,ananthunageswari@mictech.edu.in,9676972109,pdf
+23H71A1271,Balantha Abhishek,IT,balanthaabhishek@mictech.edu.in,7989960828,pdf
+23H71A1272,Bandaru Rajesh,IT,bandarurajesh@mictech.edu.in,9704146729,pdf
+23H71A1273,Bejawada Sri Lakshmi Triveni,IT,bejawadasltriveni@mictech.edu.in,9110718778,pdf
+23H71A1274,Bevara Bhavani,IT,bevarabhavani@mictech.edu.in,9347113119,pdf
+23H71A1275,Chaganti Lavanya,IT,chagantilavanya@mictech.edu.in,9100665579,pdf
+23H71A1276,Chanamala Yaminisaraswathi,IT,chanamalayaminisaraswathi@mictech.edu.in,7842383578,pdf
+23H71A1277,Devarakonda Durgesh,IT,devarakondadurgesh@mictech.edu.in,9603186286,pdf
+23H71A1278,Dondaapti Yamini Vagdevi,IT,dondapatiyamini@mictech.edu.in,9182734646,pdf
+23H71A1279,Dumpa Nikitha,IT,dumpanikitha@mictech.edu.in,9573458269,pdf
+23H71A1280,Duriseti Chandu Shankara Chari,IT,duriseticshankara@mictech.edu.in,9347268504,pdf
+23H71A1281,Gade Srikanth Reddy,IT,gadesrikanth@mictech.edu.in,9398643209,pdf
+23H71A1282,Goda Prasanna,IT,godaprasanna@mictech.edu.in,9676141535,pdf
+23H71A1283,Goriparthi Harshavardhana Raju,IT,goriparthiharshav@mictech.edu.in,6305739327,pdf
+23H71A1284,Goriparthi Mahesh,IT,goriparthimahesh@mictech.edu.in,8317643757,pdf
+23H71A1285,Gorrepati Jeevamani,IT,gorrapatijeevamani@mictech.edu.in,8885499866,pdf
+23H71A1286,Guduru Kavya,IT,gudurukavya@mictech.edu.in,8919173009,pdf
+23H71A1287,Gunda Chiranjeevi Sai,IT,gundachiranjeevi@mictech.edu.in,8074300723,pdf
+23H71A1289,Gunturu Bhavya Satvika,IT,gunturubhavya@mictech.edu.in,87123 35348,pdf
+23H71A1291,Javisetty Maheswari,IT,javisettymaheswari@mictech.edu.in,9963960547,pdf
+23H71A1292,Kalapala Salman,IT,kalapalasalman@mictech.edu.in,7288966238,pdf
+23H71A1293,Kalavala Thanmai Srujitha,IT,kalavalathanmai@mictech.edu.in,8247418431,pdf
+23H71A1294,Kalupukuri Vardhan,IT,kalupukurivardhan@mictech.edu.in,9618179247,pdf
+23H71A1295,Kokkiligadda Tejomaya,IT,kokkiligaddatejomaya@mictech.edu.in,6301726694,pdf
+23H71A1296,Koppalli Niharika,IT,koppalliniharika@mictech.edu.in,9063934469,pdf
+23H71A1297,Kosuri Sai Naga Akhil,IT,kosurisnakhil@mictech.edu.in,8522947689,pdf
+23H71A1298,Kota Akhila,IT,kotaakhila@mictech.edu.in,9346241248,pdf
+23H71A1299,Meesala Naveen,IT,meesalanaveen@mictech.edu.in,6281737926,pdf
+23H71A12A0,Nallani Kalyan Chowdary,IT,nallanikalyan@mictech.edu.in,9642106467,pdf
+23H71A12A1,Nallapuneni Vijay Sekhar,IT,nallapunenivijay@mictech.edu.in,9346447565,pdf
+23H71A12A2,Nandyala Veera Naga Bharath Kumar,IT,nandyalavnbharath@mictech.edu.in,8555004279,pdf
+23H71A12A3,Nemalipuri Naveena,IT,nemalipurinaveena@mictech.edu.in,7815924935,pdf
+23H71A12A5,Pabbisetti Trinadh Rama Chandra,IT,pabbisettitrinadh@mictech.edu.in,9848765610,pdf
+23H71A12A6,Palaparthi Bharath,IT,palaparthibharath@mictech.edu.in,6305504819,pdf
+23H71A12A7,Pesaramelli Sandhya,IT,pesaramellisandhya@mictech.edu.in,9502838582,pdf
+23H71A12A8,Polisetty Naga Durga Indu,IT,polisettyndurgaindu@mictech.edu.in,8328504749,pdf
+23H71A12A9,Poturaju Syam Kumar,IT,poturajusyamkumar@mictech.edu.in,9705339577,pdf
+23H71A12B0,Prathuru Nandu,IT,prathurunandu@mictech.edu.in,6305799580,pdf
+23H71A12B1,Pullagura Pujitha,IT,pullagurapujitha@mictech.edu.in,9494009750,pdf
+23H71A12B2,Rajaboyina Kavya,IT,rajaboyinakavya@mictech.edu.in,9391439911,pdf
+23H71A12B3,Ramireddy Rakesh,IT,ramireddyrakesh@mictech.edu.in,8247765996,pdf
+23H71A12B4,Ravipati Lokesh,IT,ravapatilokesh@mictech.edu.in,8121129964,pdf
+23H71A12B5,Reddy Ajay,IT,reddyajay@mictech.edu.in,9381233731,pdf
+23H71A12B6,Rentapalli Gopi Chand,IT,rentapalligopichand@mictech.edu.in,9885680230,pdf
+23H71A12B7,Repalli Pavan Sai,IT,repallipavansa@mictech.edu.in,9100151710,pdf
+23H71A12B8,Sanam Pradeep Kumar,IT,sanampradeep@mictech.edu.in,9390690489,pdf
+23H71A12B9,Shaik Bee Afrin,IT,shaikbeeafrin@mictech.edu.in,9391320558,pdf
+23H71A12C0,Shaik Kamal Basha,IT,shaikkamalbasha@mictech.edu.in,8247402940,pdf
+23H71A12C1,Shaik Reshma,IT,shaikreshma@mictech.edu.in,8341140727,pdf
+23H71A12C3,Taragaturi Prabhu Syam Prasad,IT,taragaturiprabhusyam@mictech.edu.in,9398770402,pdf
+23H71A12C4,Tata Divyasri,IT,tatadivyasri@mictech.edu.in,9701042607,pdf
+23H71A12C5,Telukuntla Sivadeepthi,IT,telukuntlasivadeepthi@mictech.edu.in,9515353545,pdf
+23H71A12C6,Thota Yaswanth Gopala Krishna,IT,thotayaswanth@mictech.edu.in,9848584155,pdf
+23H71A12C9,Vallabhaneni Rakshitha,IT,vallabhanenirakshitha@mictech.edu.in,7780604696,pdf
+23H71A12D0,Vengala Naga Maha Lakshmi,IT,vengalanmahalakshmi@mictech.edu.in,8639965969,pdf
+23H71A12D1,Yerranagula Sai Kumar,IT,yerranagulasaikumar@mictech.edu.in,9014958901,pdf
+23H71A12D2,Vemavarapu Puneeth Sowri,IT,vemavarapupuneeth@mictech.edu.in,8977459496,pdf
+24H71A0101,Adapa Lokeswara Rao,CE,adapalokeswararao@mictech.edu.in,8179988840,xlsx
+24H71A0102,Battula Pradeep,CE,battulapradeep@mictech.edu.in,8096735177,xlsx
+24H71A0103,Boggavarapu Ramadurgamouli,CE,boggavarapuamouli@mictech.edu.in,7207069436,xlsx
+24H71A0104,Bokka Subhash,CE,bokkasubhash@mictech.edu.in,9885192222,xlsx
+24H71A0105,Darelli Narasimha Rao,CE,darellinarasimharao@mictech.edu.in,6301953772,xlsx
+24H71A0106,Gadda Ashok Kumar,CE,gaddaashokkumar@mictech.edu.in,6305304218,xlsx
+24H71A0107,Gottipati Tarun,CE,gottipatitarun@mictech.edu.in,7075039364,xlsx
+24H71A0108,Kama Sowmya Rani,CE,kamasowmyarani@mictech.edu.in,9963711519,xlsx
+24H71A0109,Kona Mallikharjun Rao,CE,konamallikharjunrao@mictech.edu.in,9515683964,xlsx
+24H71A0110,Koya Praveen Kumar,CE,koyapraveenkumar@mictech.edu.in,8977163064,xlsx
+24H71A0111,Madhira Ganesh Reddy,CE,madhiraganeshreddy@mictech.edu.in,8501950650,xlsx
+24H71A0112,Manda Kranti Kumar,CE,mandakrantikumar@mictech.edu.in,7075284772,xlsx
+24H71A0113,Mekala Gnana Venkata Vara Prasad,CE,mekalavaraprasad@mictech.edu.in,9666268758,xlsx
+24H71A0115,Pallapu Srinadh,CE,pallapusrinadh@mictech.edu.in,8309225592,xlsx
+24H71A0116,Papanaboina Papaiah,CE,papanaboinapapaiah@mictech.edu.in,8309854392,xlsx
+24H71A0117,Pasupuleti Adi Venkata Sri Nithin,CE,pasupuletiadivenkatasrinithin@mictech.edu.in,8790347617,xlsx
+24H71A0118,Payyavula Siddardha,CE,payyavulasiddardha@mictech.edu.in,9346825269,xlsx
+24H71A0119,Peyyala Manoj Kumar,CE,peyyalamanojkumar@mictech.edu.in,7330708925,xlsx
+24H71A0120,Ravuri Raviteja,CE,ravuriraviteja@mictech.edu.in,9573334171,xlsx
+24H71A0121,Syed John Basha,CE,syedjohnbasha@mictech.edu.in,8466041660,xlsx
+24H71A0122,Talupula Prasanna,CE,talupulaprasanna@mictech.edu.in,9346443925,xlsx
+24H71A0123,Thogaru Tarun Kumar,CE,thogarutarunkumar@mictech.edu.in,6281761236,xlsx
+24H71A0124,Tungam Tharun Babu,CE,tungamtharunbabu@mictech.edu.in,8919657579,xlsx
+24H71A0125,Ulavalapudi Dileep,CE,ulavalapudidileep@mictech.edu.in,6302862852,xlsx
+24H71A0126,Veeranki Eswar,CE,veerankieswar@mictech.edu.in,9701221710,xlsx
+24H71A0201,Alla Sasi Kumar,EEE,allasasikumar@mictech.edu.in,9492514471,xlsx
+24H71A0202,Amarlapudi Lazar,EEE,amarlapudilazar@mictech.edu.in,8247470551,xlsx
+24H71A0203,Ananthu Anusha,EEE,ananthuanusha@mictech.edu.in,8977076254,xlsx
+24H71A0204,Annamdevula Sudheer,EEE,annamdevulasudheer@mictech.edu.in,6281868248,xlsx
+24H71A0205,Arumakala Abhiram,EEE,arumakulaabhiram@mictech.edu.in,9701895729,xlsx
+24H71A0206,Badisa Madhav,EEE,badisamadhav@mictech.edu.in,8309661356,xlsx
+24H71A0207,Chalamala Veera Nageswararao,EEE,chalamalanageswararao@mictech.edu.in,7993083873,xlsx
+24H71A0208,Chilukuri Siva Rosi Reddy,EEE,chilukurisivarosireddy@mictech.edu.in,9347216705,xlsx
+24H71A0209,Chinta Uma Maheswara Rao,EEE,chintaumamaheswararao@mictech.edu.in,7416311689,xlsx
+24H71A0210,Chintalacheruvu L K S D Gayatri,EEE,chintalacheruvugayatri@mictech.edu.in,8332839969,xlsx
+24H71A0211,Chinthati Charanya Sivani,EEE,chinthaticharanyasivani@mictech.edu.in,9652850137,xlsx
+24H71A0212,Chirra Nagatejaswi,EEE,chirranagatejaswi@mictech.edu.in,7207078427,xlsx
+24H71A0213,Dokka Rakesh,EEE,dokkarakesh@mictech.edu.in,9052814071,xlsx
+24H71A0214,Eamani Bhanu Prakash,EEE,eamanibhanuprakash@mictech.edu.in,8179833249,xlsx
+24H71A0215,Emmadi Durga,EEE,emandidurga@mictech.edu.in,9705916656,xlsx
+24H71A0216,Gudela Naga Thanishka,EEE,gudelanagathanishka@mictech.edu.in,8897846148,xlsx
+24H71A0217,Kadavakolli Nandha Kishore,EEE,kadavakollinandhakishore@mictech.edu.in,9849485961,xlsx
+24H71A0218,Kalangi Venkateswara Rao,EEE,kalangivenkateswararao@mictech.edu.in,6281314879,xlsx
+24H71A0219,Kanagala Vasu,EEE,kanagalavasu@mictech.edu.in,9963885185,xlsx
+24H71A0220,Kanaparthi Sampath Kumar,EEE,kanaparthisampathkumar@mictech.edu.in,7794894303,xlsx
+24H71A0221,Kodavatikanti Jyothi,EEE,kodavatikantijyothi@mictech.edu.in,8341061644,xlsx
+24H71A0222,Kondru Vamsi Krishna,EEE,kondruvamsikrishna@mictech.edu.in,9502985775,xlsx
+24H71A0223,Kumbham Anjali,EEE,kumbhamanjali@mictech.edu.in,7207802421,xlsx
+24H71A0224,Kuraganti Ramya,EEE,kuragantiramya@mictech.edu.in,9848556127,xlsx
+24H71A0225,Maganti Revanth Kumar,EEE,magantirevanthkumar@mictech.edu.in,9505308169,xlsx
+24H71A0226,Mamidi Hyma,EEE,mamidihyma@mictech.edu.in,9502339676,xlsx
+24H71A0227,Manukonda Vijayababu,EEE,manukondavijayababu@mictech.edu.in,8019777958,xlsx
+24H71A0228,Markapurapu Hima Sri,EEE,markapurapuhimasri@mictech.edu.in,8143195414,xlsx
+24H71A0229,Masanam Bhuvaneswar,EEE,masanambhuvaneswar@mictech.edu.in,7893405341,xlsx
+24H71A0230,Mattakoyya Chandrashekar,EEE,mattakoyyachandrashekar@mictech.edu.in,6302978315,xlsx
+24H71A0232,Orsu Siva Mani,EEE,orsusivamani@mictech.edu.in,6300934194,xlsx
+24H71A0233,Paladhi Buddha Balaji,EEE,paladhibuddhabalaji@mictech.edu.in,9542416319,xlsx
+24H71A0234,Pallapu Anil,EEE,pallapuanil@mictech.edu.in,7032818936,xlsx
+24H71A0235,Paritala Jagadish,EEE,paritalajagadish@mictech.edu.in,9182247391,xlsx
+24H71A0236,Peddapati Kusuma Bhanu,EEE,peddapatikusumabhanu@mictech.edu.in,9849558185,xlsx
+24H71A0237,Pilli Dharaneswara Sri Sashank,EEE,pillisashank@mictech.edu.in,8179122215,xlsx
+24H71A0238,Pothina Vedaditya Karthik,EEE,pothinavedadityakarthik@mictech.edu.in,8886033599,xlsx
+24H71A0239,Repalle Naga Jagadeep,EEE,repallenagajagadeep@mictech.edu.in,967666943,xlsx
+24H71A0240,Saale Rajesh,EEE,saalerajesh@mictech.edu.in,7386140153,xlsx
+24H71A0241,Salimadugu Siva Reddy,EEE,salimadugusivareddy@mictech.edu.in,9573436681,xlsx
+24H71A0242,Shaheen Shaik,EEE,shaheenshaik@mictech.edu.in,7670974939,xlsx
+24H71A0243,Siddila Teja,EEE,siddilateja@mictech.edu.in,9652508977,xlsx
+24H71A0244,Somoju Yamini Venkata Sravani,EEE,somojusravani@mictech.edu.in,9866597915,xlsx
+24H71A0245,Tadikonda Hariprasad,EEE,tadikondahariprasad@mictech.edu.in,9440801024,xlsx
+24H71A0301,Annapureddy Chandra Sekhar Reddy,ME,annapureddychandrasekhar@mictech.edu.in,9948589683,xlsx
+24H71A0302,Banavath Syam Kumar Nayak,ME,banavathsyamkumar@mictech.edu.in,7207854929,xlsx
+24H71A0303,Banka Sivaji,ME,bankasivaji@mictech.edu.in,9848140971,xlsx
+24H71A0305,Chatla Jagadeesh,ME,chatlajagadeesh@mictech.edu.in,9032939276,xlsx
+24H71A0306,Chirla Naga Mahesh,ME,chirlanagamahesh@mictech.edu.in,8688857683,xlsx
+24H71A0308,Duba Thrivikram Mani Kumar,ME,dubathrivikrammanikumar@mictech.edu.in,8977063551,xlsx
+24H71A0309,Jammula Jaswanth Kalyan,ME,jammulajaswanthkalyan@mictech.edu.in,8106227479,xlsx
+24H71A0312,Kommu Dinesh Naidu,ME,kommudineshnaidu@mictech.edu.in,8520910843,xlsx
+24H71A0315,Nunna Hima Venkata Harshith,ME,nunnaharshith@mictech.edu.in,9515591574,xlsx
+24H71A0316,Palukuri Bannu Babu,ME,palukuribannubabu@mictech.edu.in,8121202419,xlsx
+24H71A0318,Panuganti Mahindhar Naidu,ME,panugantimahidhar@mictech.edu.in,9063555989,xlsx
+24H71A0319,Para Srinivas,ME,parasrinivas@mictech.edu.in,9848620039,xlsx
+24H71A0320,Prasadam Sravan Eswar,ME,prasadamsravaneswar@mictech.edu.in,9573898014,xlsx
+24H71A0321,Rajulapati Ganesh,ME,rajulapatiganesh@mictech.edu.in,8885831456,xlsx
+24H71A0323,Uttapalla Siva Shankar,ME,uttapallasivashankar@mictech.edu.in,8985555206,xlsx
+24H71A0324,Vaka Jwala Umesh Chandra Naidu,ME,vakajwalaumeshchandra@mictech.edu.in,9912434042,xlsx
+24H71A0401,Attili Bhaskara Rao,ECE,attilibhaskararao@mictech.edu.in,9642626885,xlsx
+24H71A0402,Araka Varshini,ECE,arakavarshini@mictech.edu.in,7569834947,xlsx
+24H71A0403,Arepalli Manikanta,ECE,arepallimanikanta@mictech.edu.in,7013464473,xlsx
+24H71A0404,Atta Tejasri,ECE,attatejasri@mictech.edu.in,9640337298,xlsx
+24H71A0405,Bajjuri Nandu,ECE,bajjurinandu@mictech.edu.in,6302477435,xlsx
+24H71A0406,Bhukya Gopi,ECE,bhukyagopi@mictech.edu.in,8688298051,xlsx
+24H71A0407,Boggarapu Govardhan,ECE,boggarapugovardhan@mictech.edu.in,7799422622,xlsx
+24H71A0408,Bolem Akhila,ECE,bolemakhila@mictech.edu.in,9381113225,xlsx
+24H71A0409,Bommireddy Manikanta Reddy,ECE,bommireddymanikanta@mictech.edu.in,7013630503,xlsx
+24H71A0410,Chekravaram Nitish Verma,ECE,chekravaramnitishverma@mictech.edu.in,8247483688,xlsx
+24H71A0411,Chenikala Naga Madhu Sai Hemanth,ECE,chenikalahemanth@mictech.edu.in,9121810646,xlsx
+24H71A0412,Chennupalli Yamini,ECE,chennupalliyamini@mictech.edu.in,6304656344,xlsx
+24H71A0413,Chinnam Sree Vali,ECE,chinnamsreevalli@mictech.edu.in,7013286445,xlsx
+24H71A0414,Chukkapalli Poojitha Chowdary,ECE,chukkapallipoojitha@mictech.edu.in,7893913435,xlsx
+24H71A0415,Dondapati Venkata Pavani,ECE,dondapativenkatapavani@mictech.edu.in,9381853396,xlsx
+24H71A0416,Donthireddy Surya Vandana,ECE,donthireddysuryavandana@mictech.edu.in,6303076522,xlsx
+24H71A0417,Dubbaku Sandhyarani,ECE,dubbakusandhyarani@mictech.edu.in,7095296578,xlsx
+24H71A0418,Eeda Renuka,ECE,eedarenuka@mictech.edu.in,9390554215,xlsx
+24H71A0419,Gandra Raja Sekhar Reddy,ECE,gandrarajasekharreddy@mictech.edu.in,8074115851,xlsx
+24H71A0420,Gopilli Ganesh,ECE,gopilliganesh@mictech.edu.in,9100838736,xlsx
+24H71A0421,Gunji Sravani,ECE,gunjisravani@mictech.edu.in,9490675226,xlsx
+24H71A0422,Kakulapati Venkata Siva Nagaraju,ECE,kakulapatinagaraju@mictech.edu.in,9392526067,xlsx
+24H71A0423,Kalluri Chenchu Lakshmi,ECE,kallurichenchulakshmi@mictech.edu.in,7893543136,xlsx
+24H71A0424,Karakavalasa Madhurima,ECE,karakavalasamadhurima@mictech.edu.in,8897082670,xlsx
+24H71A0425,Karumanchi Mary Sowmya,ECE,karumanchimarysowmya@mictech.edu.in,9618936516,xlsx
+24H71A0426,Kasarelli Siva Krishna,ECE,kasarellisivakrishna@mictech.edu.in,9014287578,xlsx
+24H71A0427,Katarapu Anesh Babu,ECE,katarapuaneshbabu@mictech.edu.in,8008881783,xlsx
+24H71A0428,Katta Navya,ECE,kattanavya@mictech.edu.in,7702340469,xlsx
+24H71A0429,Kondapureddy Deepika,ECE,kondapureddydeepika@mictech.edu.in,7893620073,xlsx
+24H71A0430,Kummarakuntla Bhargav,ECE,kummarakuntlabhargav@mictech.edu.in,8309062681,xlsx
+24H71A0431,Kuna Nagi Reddy,ECE,kunanagireddy@mictech.edu.in,9494796376,xlsx
+24H71A0432,Maddi Jagadeesh,ECE,maddijagadeesh@mictech.edu.in,7842717274,xlsx
+24H71A0433,Madiraju Suman,ECE,madirajusuman@mictech.edu.in,9391762746,xlsx
+24H71A0434,Mahammad Jaffar Sadiq,ECE,mahammadjaffarsadiq@mictech.edu.in,7396332422,xlsx
+24H71A0435,Mandasu Sasidhar,ECE,mandasusasidhar@mictech.edu.in,9052497779,xlsx
+24H71A0436,Mattukoyya Ramanaiah,ECE,mattukoyyaramanaiah@mictech.edu.in,8143105062,xlsx
+24H71A0437,Mendem Akhil Bharath Kumar,ECE,mendembharathkumar@mictech.edu.in,9182844013,xlsx
+24H71A0438,Mettela Sai Ram,ECE,mettelasairam@mictech.edu.in,9346116017,xlsx
+24H71A0439,Mulugu Sneha,ECE,mulugusneha@mictech.edu.in,7893017954,xlsx
+24H71A0440,Nakka Durga Bhanu Prasad,ECE,nakkabhanuprasad@mictech.edu.in,9014250925,xlsx
+24H71A0441,Nandru Vyshnavi,ECE,nandruvyshnavi@mictech.edu.in,7569188659,xlsx
+24H71A0442,Narasapurapu Mohan Sai,ECE,narasapurapumohansai@mictech.edu.in,8008801844,xlsx
+24H71A0443,Pagidi Venkateswara Rao,ECE,pagidivenkateswararao@mictech.edu.in,8074538614,xlsx
+24H71A0444,Parsa Bhavyasri,ECE,parsabhavyasri@mictech.edu.in,9848365224,xlsx
+24H71A0445,Pathuri Devakumar,ECE,pathuridevakumar@mictech.edu.in,7337348568,xlsx
+24H71A0446,Pesaramelli Vinod,ECE,pesaramellivinod@mictech.edu.in,8977679188,xlsx
+24H71A0447,Polagani Jahanavi,ECE,polaganijahanavi@mictech.edu.in,7386734443,xlsx
+24H71A0448,Purushothapatnam Teja Sree,ECE,ptejasree@mictech.edu.in,9000141515,xlsx
+24H71A0449,Puthaboyina Bhavani Sankar,ECE,puthaboyinabhavanisankar@mictech.edu.in,9000818370,xlsx
+24H71A0450,Rakkisa Megha Venkata Syam,ECE,rakkisasyam@mictech.edu.in,9346143462,xlsx
+24H71A0451,Remala Joshitha,ECE,remalajoshitha@mictech.edu.in,9347271172,xlsx
+24H71A0452,Shaik Ameer,ECE,shaikameer@mictech.edu.in,8555020310,xlsx
+24H71A0453,Shaik Jafer,ECE,shaikjafer@mictech.edu.in,7660808999,xlsx
+24H71A0454,Shaik Kulsum,ECE,shaikkulsum@mictech.edu.in,8688185449,xlsx
+24H71A0455,Shaik Mohammad Rafi,ECE,shaikmohammadrafi@mictech.edu.in,8688025610,xlsx
+24H71A0456,Shaik Nasima,ECE,shaiknasima@mictech.edu.in,9440376437,xlsx
+24H71A0457,Shaik Thaju,ECE,shaikthaju@mictech.edu.in,9703288343,xlsx
+24H71A0458,Syamala Pujitha,ECE,syamalapujitha@mictech.edu.in,8143734945,xlsx
+24H71A0459,Tadepalli Lakshmi Hanithra,ECE,tadepallilakshmihanithra@mictech.edu.in,9910395474,xlsx
+24H71A0460,Tempalli Rama Krishna,ECE,tempalliramakrishna@mictech.edu.in,9390194366,xlsx
+24H71A0461,Tinnaluri Mohana Venkata Laxmi Sai Priya,ECE,tinnalurisaipriya@mictech.edu.in,8885436919,xlsx
+24H71A0462,Velpula Pranitha,ECE,velpulapranitha@mictech.edu.in,8639956753,xlsx
+24H71A0463,Vemula Karthik,ECE,vemulakarthik@mictech.edu.in,6303972765,xlsx
+24H71A0464,Yarlagadda Manikanta Sai,ECE,yarlagaddamanikantasai@mictech.edu.in,8639992912,xlsx
+24H71A0465,Yarramsetty Nagamanikanta Raju,ECE,yarramsettymanikanta@mictech.edu.in,9640682697,xlsx
+24H71A0466,Adireddy Sasikanth,ECE,adireddysasikanth@mictech.edu.in,7670976293,xlsx
+24H71A0467,Allu Pavan Kumar,ECE,allupavankumar@mictech.edu.in,8978306521,xlsx
+24H71A0468,B Nitish,ECE,bnitish@mictech.edu.in,9474212546,xlsx
+24H71A0469,Bandlamudi Nihar,ECE,bandlamudinihar@mictech.edu.in,7989053702,xlsx
+24H71A0470,Battu Rohini,ECE,batturohini@mictech.edu.in,9346725858,xlsx
+24H71A0471,Battula Srilakshmi,ECE,battulasrilakshmi@mictech.edu.in,7036953749,xlsx
+24H71A0472,Bhukya Gopichand,ECE,bhukyagopichand@mictech.edu.in,7981728581,xlsx
+24H71A0473,Bhupathi Prem Tej,ECE,bhupathipremtej@mictech.edu.in,9951566999,xlsx
+24H71A0474,Bobbillapati Sowmya Sri,ECE,bobbillapatisowmyasri@mictech.edu.in,8008868178,xlsx
+24H71A0475,Bodicharla Punith kumar,ECE,bodicharlapunithkumar@mictech.edu.in,7989725920,xlsx
+24H71A0476,Bolisetti Vighnesh Sri Naga Sai,ECE,bolisettinagasai@mictech.edu.in,9398936498,xlsx
+24H71A0477,Chigurupati Teja Sree,ECE,chigurupatitejasree@mictech.edu.in,7675056654,xlsx
+24H71A0478,Chiliveru Sivasankar,ECE,chiliverusivasankar@mictech.edu.in,9347580700,xlsx
+24H71A0479,Chollangi Dileep Kumar,ECE,chollangidileepkumar@mictech.edu.in,9392359416,xlsx
+24H71A0480,Damineni Bhavyasri,ECE,daminenibhavyasri@mictech.edu.in,8074963994,xlsx
+24H71A0481,Gudavalli Venkata Naresh,ECE,gudavallinaresh@mictech.edu.in,9133531324,xlsx
+24H71A0482,Guduru Nagasri,ECE,gudurunagasri@mictech.edu.in,9392769175,xlsx
+24H71A0483,Gugulothu Eswar Nayak,ECE,gugulothueswarnayak@mictech.edu.in,8019141049,xlsx
+24H71A0484,Jagannadham Durga Harish,ECE,jagannadhamharish@mictech.edu.in,6301134862,xlsx
+24H71A0485,Jakkampudi Vasavi,ECE,jakkampudivasavi@mictech.edu.in,9391810481,xlsx
+24H71A0486,Janjyam Naga Venkata Sai Dheeraj,ECE,janjyamsaidheeraj@mictech.edu.in,8885121967,xlsx
+24H71A0487,Kandhi Madan Sai,ECE,kandhimadansai@mictech.edu.in,9505753331,xlsx
+24H71A0488,Kolakaluri Rohith,ECE,kolakalurirohith@mictech.edu.in,9347781040,xlsx
+24H71A0489,Kommavarapu bhavya,ECE,kommavarapubhavya@mictech.edu.in,8919543054,xlsx
+24H71A0490,Koppanathi Syam Kumar,ECE,koppanathisyamkumar@mictech.edu.in,9542130650,xlsx
+24H71A0491,Kopuru Navyasri,ECE,kopurunavyasri@mictech.edu.in,9705254441,xlsx
+24H71A0492,Kukkala Lakshmi Durga,ECE,kukkalalakshmidurga@mictech.edu.in,8520955356,xlsx
+24H71A0493,Kusuma Vadlamudi,ECE,kusumavadlamudi@mictech.edu.in,9908246414,xlsx
+24H71A0494,Lella Sai Ganesh,ECE,lellasaiganesh@mictech.edu.in,6303775611,xlsx
+24H71A0495,Maganti Harish,ECE,magantiharish@mictech.edu.in,9063991931,xlsx
+24H71A0496,Mahadev Lokeswari,ECE,mahadevlokeswari@mictech.edu.in,7569914797,xlsx
+24H71A0497,Mamilla Mayur Kumar,ECE,mamillamayurkumar@mictech.edu.in,9000843701,xlsx
+24H71A0498,Mandadi Revanth Sai,ECE,mandadirevanthsai@mictech.edu.in,9392571209,xlsx
+24H71A0499,Mandapati Surya Gopal,ECE,mandapatisuryagopal@mictech.edu.in,8977530373,xlsx
+24H71A04A0,Markapudi Gowripriya,ECE,markapudigowripriya@mictech.edu.in,7997602947,xlsx
+24H71A04A1,Maruthai Veeran Jagadeesh,ECE,maruthaijagadeesh@mictech.edu.in,7981797423,xlsx
+24H71A04A2,Meesala Lakshmi Indrani,ECE,meesalalakshmiindrani@mictech.edu.in,6303320889,xlsx
+24H71A04A3,Mohammed Noor E Rihan,ECE,mohammednoorerihan@mictech.edu.in,9059918706,xlsx
+24H71A04A4,Mopidevi Chethan Abhiram,ECE,mopideviabhiram@mictech.edu.in,7013698335,xlsx
+24H71A04A5,Munnangi Sasidhar,ECE,munnangisasidhar@mictech.edu.in,8142177207,xlsx
+24H71A04A6,Nadakuditi Prasanthi,ECE,nadakuditiprasanthi@mictech.edu.in,8333096861,xlsx
+24H71A04A7,Nakirikanti Jasmin,ECE,nakirikantijasmin@mictech.edu.in,9848064187,xlsx
+24H71A04A8,Nakka Praveen,ECE,nakkapraveen@mictech.edu.in,9347483467,xlsx
+24H71A04A9,Nallamekala Karthik,ECE,nallamekalakarthik@mictech.edu.in,6305898260,xlsx
+24H71A04B0,Nunna Harini,ECE,nunnaharini@mictech.edu.in,6305064642,xlsx
+24H71A04B1,Pamidimarri Narendra,ECE,pamidimarrinarendra@mictech.edu.in,8639425242,xlsx
+24H71A04B2,Parepalli Vineetha Bhargavi,ECE,parepallibhargavi@mictech.edu.in,9391268745,xlsx
+24H71A04B3,Paritala Bhandhavya,ECE,paritalabhandhavya@mictech.edu.in,7415995359,xlsx
+24H71A04B4,Pattem Chandana,ECE,pattemchandana@mictech.edu.in,7396797148,xlsx
+24H71A04B5,Perike Karthik,ECE,perikekarthik@mictech.edu.in,9014204504,xlsx
+24H71A04B6,Peyyala Manohar,ECE,peyyalamanohar@mictech.edu.in,8179048925,xlsx
+24H71A04B7,Pitta Sanjay,ECE,pittasanjay@mictech.edu.in,6300044825,xlsx
+24H71A04B8,Pokala Devi Satwika,ECE,pokaladevisatwika@mictech.edu.in,7794847767,xlsx
+24H71A04B9,Ponnapalli Vinay,ECE,ponnapallivinay@mictech.edu.in,7095505679,xlsx
+24H71A04C0,Shaik Ahty Shamul Haq,ECE,shaikahtyshamulhaq@mictech.edu.in,7207717068,xlsx
+24H71A04C1,Shaik Baji,ECE,shaikbaji@mictech.edu.in,9121582219,xlsx
+24H71A04C3,Shaik Nagulmeera,ECE,shaiknagulmeera@mictech.edu.in,7993996923,xlsx
+24H71A04C4,Tangirala Vamsi,ECE,tangiralavamsi@mictech.edu.in,8374637008,xlsx
+24H71A04C5,Thota Sai Pravallika,ECE,thotasaipravallika@mictech.edu.in,7036441025,xlsx
+24H71A04C6,Thota Vinay Kumar,ECE,thotavinaykumar@mictech.edu.in,9652691359,xlsx
+24H71A04C7,Tumma Dedeepya,ECE,tummadedeepya@mictech.edu.in,8247668189,xlsx
+24H71A04C8,Vangapalli Leela Sai Manohar,ECE,vangapallimanohar@mictech.edu.in,9666780798,xlsx
+24H71A04D0,Vemuri Guna Shekar,ECE,vemurigunashekar@mictech.edu.in,7997202831,xlsx
+24H71A04D1,Achanta Bhagya Sri Satya Alekhya,ECE,achantaalekhya@mictech.edu.in,6304138559,xlsx
+24H71A04D2,Akkapolu Abhishek,ECE,akkapoluabhishek@mictech.edu.in,9014707416,xlsx
+24H71A04D3,Allamsetti Durga Vaishnavi,ECE,allamsettivaishnavi@mictech.edu.in,7993935860,xlsx
+24H71A04D4,Bachhu Prananya,ECE,bachhuprananya@mictech.edu.in,9059660069,xlsx
+24H71A04D5,Bandiboyina Venkatesh,ECE,bandiboyinavenkatesh@mictech.edu.in,8639979693,xlsx
+24H71A04D6,Bandila Yagnitha,ECE,bandilayagnitha@mictech.edu.in,7386842589,xlsx
+24H71A04D7,Battula Jaswanth,ECE,battulajaswanth@mictech.edu.in,6301947881,xlsx
+24H71A04D8,Bodapati Nissy Tejaswini,ECE,bodapatinissytejaswini@mictech.edu.in,7036940125,xlsx
+24H71A04D9,Chanugandla Santhosh,ECE,chanugandlasanthosh@mictech.edu.in,9603195789,xlsx
+24H71A04E0,Chatragadda Bhargav,ECE,chatragaddabhargav@mictech.edu.in,6304978248,xlsx
+24H71A04E1,Chodavarapu Dinesh Kumar,ECE,chodavarapudineshkumar@mictech.edu.in,7842630723,xlsx
+24H71A04E2,Dharavathu Bharath,ECE,dharavathubharath@mictech.edu.in,9390507377,xlsx
+24H71A04E3,Gampasanthala Padmini,ECE,gampasanthalapadmini@mictech.edu.in,8688443892,xlsx
+24H71A04E4,Ganapavarapu Supraja,ECE,ganapavarapusupraja@mictech.edu.in,888587378,xlsx
+24H71A04E5,Gottam Preethi,ECE,gottampreethi@mictech.edu.in,8074840207,xlsx
+24H71A04E6,Gude Anil,ECE,gudeanil@mictech.edu.in,6303998065,xlsx
+24H71A04E7,Gudeti Roja,ECE,gudetiroja@mictech.edu.in,9110783534,xlsx
+24H71A04E8,Inala Santosh Kumar,ECE,inalasantoshkumar@mictech.edu.in,9849682923,xlsx
+24H71A04E9,Kadumala Karthik,ECE,kadumalakarthik@mictech.edu.in,9494112772,xlsx
+24H71A04F0,Kakuleti Mounika,ECE,kakuletimounika@mictech.edu.in,9182013533,xlsx
+24H71A04F1,Kalingi Keerthi,ECE,kalingikeerthi@mictech.edu.in,7702107679,xlsx
+24H71A04F2,Kasani Venkata Durga Rao,ECE,kasanidurgarao@mictech.edu.in,9618754229,xlsx
+24H71A04F3,Katamreddy Siva Parvathi,ECE,katamreddysivaparvathi@mictech.edu.in,9346723967,xlsx
+24H71A04F4,Katarapu Sujith,ECE,katarapusujith@mictech.edu.in,8919444905,xlsx
+24H71A04F5,Kodali Jahnavi,ECE,kodalijahnavi@mictech.edu.in,7702543459,xlsx
+24H71A04F6,Kumbha Harshitha Lakshmi,ECE,kumbhaharshithalakshmi@mictech.edu.in,8019284207,xlsx
+24H71A04F7,Kummarapalli Sai Charan Teja,ECE,kummarapallisaicharan@mictech.edu.in,6361531551,xlsx
+24H71A04F8,Kuraganti Venkatesh,ECE,kuragantivenkatesh@mictech.edu.in,8074334389,xlsx
+24H71A04F9,Lakavath Lavanya,ECE,lakavathlavanya@mictech.edu.in,8247485618,xlsx
+24H71A04G0,Lingala Veera Venkata Gowtham,ECE,lingalagowtham@mictech.edu.in,9247462628,xlsx
+24H71A04G1,Madala Venkata Vamsi,ECE,madalavenkatavamsi@mictech.edu.in,9392552810,xlsx
+24H71A04G2,Maddiguntla Naveen,ECE,maddiguntlanaveen@mictech.edu.in,9652966898,xlsx
+24H71A04G3,Mallavalli Venkata Ravindra,ECE,mallavalliravindra@mictech.edu.in,9493799017,xlsx
+24H71A04G4,Mathangi Prasanth Kumar,ECE,mathangiprasanthkumar@mictech.edu.in,9398636968,xlsx
+24H71A04G5,Mecharapu Venkat,ECE,mecharapuvenkat@mictech.edu.in,9248724201,xlsx
+24H71A04G6,Medikonda Rajasekhar Reddy,ECE,medikondarajasekhar@mictech.edu.in,9908264825,xlsx
+24H71A04G7,Mohammad Irfan,ECE,mohammadirfan@mictech.edu.in,7893647229,xlsx
+24H71A04G8,Nakka Vani,ECE,nakkavani@mictech.edu.in,9652554341,xlsx
+24H71A04G9,Nalluri Karthik,ECE,nallurikarthik@mictech.edu.in,9515339887,xlsx
+24H71A04H0,Nanneboina Akhila,ECE,nanneboinaakhila@mictech.edu.in,8978449231,xlsx
+24H71A04H1,Nayani Raga Deepika,ECE,nayaniragadeepika@mictech.edu.in,9848142937,xlsx
+24H71A04H2,Odugu Charitha,ECE,odugucharitha@mictech.edu.in,8790357033,xlsx
+24H71A04H3,Padamata Tarun,ECE,padamatatarun@mictech.edu.in,9618686184,xlsx
+24H71A04H4,Paidi Kavya,ECE,paidikavya@mictech.edu.in,8790801862,xlsx
+24H71A04H5,Pallepogu Sruthi,ECE,pallepogusruthi@mictech.edu.in,9553361841,xlsx
+24H71A04H6,Panam Rajesh,ECE,panamrajesh@mictech.edu.in,9177561535,xlsx
+24H71A04H7,Perna Hemanth Kumar,ECE,pernahemanthkumar@mictech.edu.in,6305283234,xlsx
+24H71A04H8,Poluparthi Sirisha,ECE,poluparthisirisha@mictech.edu.in,9573404665,xlsx
+24H71A04H9,Raparla Devandra Naga Venkata Sai Pavan,ECE,raparlasaipavan@mictech.edu.in,7305114761,xlsx
+24H71A04I0,Ravula Bhargavi,ECE,ravulabhargavi@mictech.edu.in,9441058299,xlsx
+24H71A04I1,Ravuri Keerthi,ECE,ravurikeerthi@mictech.edu.in,9390052450,xlsx
+24H71A04I2,Rayanchu Nageswara Rao,ECE,rayanchunageswararao@mictech.edu.in,9177957493,xlsx
+24H71A04I3,Repalle Pavan Gopi Manikanta Sai,ECE,repallemanikantasai@mictech.edu.in,9618239075,xlsx
+24H71A04I4,Shaik Haffizuddin,ECE,shaikhaffizuddin@mictech.edu.in,6301650192,xlsx
+24H71A04I5,Shaik Haseena,ECE,shaikhaseena@mictech.edu.in,9347730542,xlsx
+24H71A04I6,Shaik Hashma,ECE,shaikhashma@mictech.edu.in,9490847965,xlsx
+24H71A04I7,Shaik Khaja Hussain,ECE,shaikkhajahussain@mictech.edu.in,9392161895,xlsx
+24H71A04I8,Shaik Khizer Mehadi,ECE,shaikkhizermehadi@mictech.edu.in,9346177599,xlsx
+24H71A04I9,Shaik Nasreen,ECE,shaiknasreen@mictech.edu.in,8897228058,xlsx
+24H71A04J0,Tadi Aswini,ECE,tadiaswini@mictech.edu.in,7702924644,xlsx
+24H71A04J1,Talasila Uma Gayatri,ECE,talasilaumagayatri@mictech.edu.in,9885174726,xlsx
+24H71A04J2,Tummala Dileep Kumar,ECE,tummaladileepkumar@mictech.edu.in,7981495245,xlsx
+24H71A04J3,Vavilapalli Likhith,ECE,vavilapallilikhith@mictech.edu.in,9346058815,xlsx
+24H71A04J4,Velicheti Rachana,ECE,velichetirachana@mictech.edu.in,6203623831,xlsx
+24H71A04J5,Vissamsetti Naga Phani Kumari,ECE,vissamsettiphanikumari@mictech.edu.in,9676053031,xlsx
+24H71A04J6,Yadavalli Rajendra,ECE,yadavallirajendra@mictech.edu.in,9959231534,xlsx
+24H71A0501,Aravapalli mohan Chandra,CSE,aravapallimohanchandra@mictech.edu.in,9553999510,xlsx
+24H71A0502,Bhavana Pavani,CSE,bhavanapavani@mictech.edu.in,7382697236,xlsx
+24H71A0503,Bodepudi Naga Nandini,CSE,bodepudinaganandini@mictech.edu.in,9398830833,xlsx
+24H71A0504,Boppudi Venkata Siva Prasad,CSE,boppudivenkatasivaprasad@mictech.edu.in,9492928429,xlsx
+24H71A0505,Chebattina Jathin Kumar,CSE,chebattinajathinkumar@mictech.edu.in,8143177273,xlsx
+24H71A0506,Cherukuri Gopi Naga Manikanta,CSE,cherukurigopinagamanikanta@mictech.edu.in,6305998080,xlsx
+24H71A0507,Chintala Narasimha Rao,CSE,chintalanarasimharao@mictech.edu.in,8500337348,xlsx
+24H71A0508,Dirisala Venkata Sai Abhishek Reddy,CSE,dirisalavenkatasaiabhishekreddy@mictech.edu.in,7794041495,xlsx
+24H71A0509,Dummanaboyina Kavya,CSE,dummanaboyinakavya@mictech.edu.in,9347050095,xlsx
+24H71A0510,Galam Aravind,CSE,galamaravind@mictech.edu.in,9704313321,xlsx
+24H71A0511,Gonela Pujitha,CSE,gonelapujitha@mictech.edu.in,8125797435,xlsx
+24H71A0512,Gudi Hemanth Naga Sai,CSE,gudihemanthnagasai@mictech.edu.in,8309384877,xlsx
+24H71A0513,Guduru Iswarya,CSE,guduruiswarya@mictech.edu.in,7981202600,xlsx
+24H71A0514,Gunturu Sravani,CSE,gunturusravani@mictech.edu.in,6303455077,xlsx
+24H71A0515,Jada Sai Prasad,CSE,jadasaiprasad@mictech.edu.in,7396727144,xlsx
+24H71A0516,Jarabala Leela Bharath,CSE,jarabalaleelabharath@mictech.edu.in,6303859612,xlsx
+24H71A0517,Joniboyina Jeevan Venkatesh,CSE,joniboyinajeevanvenkatesh@mictech.edu.in,9398384084,xlsx
+24H71A0518,Kalyanam Ajith Krishna,CSE,kalyanamajithkrishna@mictech.edu.in,8106421898,xlsx
+24H71A0519,Kamma Chandrika,CSE,kammachandrika@mictech.edu.in,8688446397,xlsx
+24H71A0520,Kanagala Devendra,CSE,kanagaladevendra@mictech.edu.in,8688041597,xlsx
+24H71A0521,Kanchi Vineela Grace Brighty,CSE,kanchivineelagracebrighty@mictech.edu.in,9951672840,xlsx
+24H71A0522,Kanumuri Navanith Varma,CSE,kanumurinavanithvarma@mictech.edu.in,8523864669,xlsx
+24H71A0523,Kasarla Dedeepya,CSE,kasarladedeepya@mictech.edu.in,8184934659,xlsx
+24H71A0524,Kethavath Sirisha,CSE,kethavathsirisha@mictech.edu.in,9032369160,xlsx
+24H71A0525,Kommisetti Anuradha,CSE,kommisettianuradha@mictech.edu.in,7207120340,xlsx
+24H71A0526,Koppisetti Pavithra,CSE,koppisettipavithra@mictech.edu.in,7815875339,xlsx
+24H71A0527,Korampalli Upi Krishna,CSE,korampalliupikrishna@mictech.edu.in,7569432480,xlsx
+24H71A0528,Kotha Chandrasekhar,CSE,kothachandrasekhar@mictech.edu.in,9502723672,xlsx
+24H71A0529,Kotla Keerthi Rani,CSE,kotlakeerthirani@mictech.edu.in,9032209917,xlsx
+24H71A0530,Kukutla Sai Naga Venkata Jwala Anuhyasri,CSE,kukutlaanuhyasri@mictech.edu.in,9347773086,xlsx
+24H71A0531,Lethadla Bhavani,CSE,lethadlabhavani@mictech.edu.in,6281406123,xlsx
+24H71A0532,Mandala Teja,CSE,mandalateja@mictech.edu.in,9381733175,xlsx
+24H71A0533,Medarametla Pranitha,CSE,medarametlapranitha@mictech.edu.in,6303942216,xlsx
+24H71A0534,Mohammad Ishrath Fathima,CSE,mohammadfathima@mictech.edu.in,9347659725,xlsx
+24H71A0535,Mohammad Sahil,CSE,mohammadsahil@mictech.edu.in,7382263454,xlsx
+24H71A0536,Nannuri Santhosh,CSE,nannurisanthosh@mictech.edu.in,6305878092,xlsx
+24H71A0537,Neelam Vyshnavi,CSE,neelamvyshnavi@mictech.edu.in,6302329657,xlsx
+24H71A0538,Nesanuru Uday Kiran Reddy,CSE,nesanuruudaykiran@mictech.edu.in,9346335469,xlsx
+24H71A0539,Pagadala Alekhya,CSE,pagadalaalekhya@mictech.edu.in,9347248301,xlsx
+24H71A0540,Pamarthi Tejaswini,CSE,pamarthitejaswini@mictech.edu.in,9347629500,xlsx
+24H71A0541,Phanithapu Teja Sri,CSE,phanithaputejasri@mictech.edu.in,9182893776,xlsx
+24H71A0542,Pilli Sisiro,CSE,pillisisiro@mictech.edu.in,9666314494,xlsx
+24H71A0543,Polukonda Poojitha,CSE,polukondapoojitha@mictech.edu.in,8712255768,xlsx
+24H71A0544,Pulagam Venkata Gopi,CSE,pulagamvenkatagopi@mictech.edu.in,8885202375,xlsx
+24H71A0545,Pulimaddi Sirisha,CSE,pulimaddisirisha@mictech.edu.in,9398082901,xlsx
+24H71A0546,Ranimekala Somanandhan,CSE,ranimekalasomanandhan@mictech.edu.in,9398467904,xlsx
+24H71A0547,Saikam Rohith Ramesh,CSE,saikamrohithramesh@mictech.edu.in,8374576297,xlsx
+24H71A0548,Sali Kavya,CSE,salikavya@mictech.edu.in,9346857461,xlsx
+24H71A0549,Sangepu Vijaya,CSE,sangepuvijaya@mictech.edu.in,8639938167,xlsx
+24H71A0550,Seelam Sri Lakshmi,CSE,seelamsrilakshmi@mictech.edu.in,9052843389,xlsx
+24H71A0551,Shaik Abdul Rehaman,CSE,shaikabdulrehaman@mictech.edu.in,9398589539,xlsx
+24H71A0552,Shaik Ameena Tabussum,CSE,shaikameenatabussum@mictech.edu.in,6281119310,xlsx
+24H71A0553,Shaik Haleema,CSE,shaikhaleema@mictech.edu.in,7989428223,xlsx
+24H71A0554,Shaik Karishma,CSE,shaikkarishma@mictech.edu.in,9347372377,xlsx
+24H71A0555,Shaik Karishma Begum,CSE,shaikkarishmabegum@mictech.edu.in,9121844390,xlsx
+24H71A0556,Shaik Yasin,CSE,shaikyasin@mictech.edu.in,6303446678,xlsx
+24H71A0557,Tejavath Anvesh,CSE,tejavathanvesh@mictech.edu.in,9505210678,xlsx
+24H71A0558,Thammisetti Nagababu,CSE,thammisettinagababu@mictech.edu.in,9963364897,xlsx
+24H71A0559,Timmasarthi Prasanthi,CSE,timmasarthiprasanthi@mictech.edu.in,7382074598,xlsx
+24H71A0560,Variganji Chaithanya Karthik,CSE,variganjichaithanyakarthik@mictech.edu.in,6301922721,xlsx
+24H71A0561,Vepuri Sarika,CSE,vepurisarika@mictech.edu.in,9492400646,xlsx
+24H71A0562,Vikkurthi Kalyani,CSE,vikkurthikalyani@mictech.edu.in,9391147638,xlsx
+24H71A0563,Vinukonda Venkata Durga Pavan Kalyan,CSE,vinukondavenkatadurgapavankalyan@mictech.edu.in,8074333432,xlsx
+24H71A0564,Yarragunta Madhuri,CSE,yarraguntamadhuri@mictech.edu.in,9381818644,xlsx
+24H71A0565,Yedulapurapu Pradeep,CSE,yedulapurapupradeep@mictech.edu.in,9848596489,xlsx
+24H71A0566,Allada Likhitha,CSE,alladalikhitha@mictech.edu.in,9492802349,xlsx
+24H71A0567,Banavath Jayanthi Bai,CSE,banavathjayanthibai@mictech.edu.in,9381824941,xlsx
+24H71A0568,Bojadla Praveen Kumar,CSE,bojadlapraveenkumar@mictech.edu.in,9666743167,xlsx
+24H71A0569,Borra Prasanthi,CSE,borraprasanthi@mictech.edu.in,9652104626,xlsx
+24H71A0570,Burra Usha Kiranmai,CSE,burraushakiranmai@mictech.edu.in,7382188214,xlsx
+24H71A0571,Bysani Keli Lakshmi Harshitha,CSE,bysanikelilakshmiharshitha@mictech.edu.in,9441458469,xlsx
+24H71A0572,Chennu Jaswanth,CSE,chennujaswanth@mictech.edu.in,8897046513,xlsx
+24H71A0573,Chinta Varshitha,CSE,chintavarshitha@mictech.edu.in,8143434219,xlsx
+24H71A0574,Chinthala Ramaiah,CSE,chinthalaramaiah@mictech.edu.in,9618417248,xlsx
+24H71A0575,Chirumamilla Sai Ram Brahmam,CSE,chirumamillasairambrahmam@mictech.edu.in,9618584491,xlsx
+24H71A0576,Dharavathu Prem Kumar,CSE,dharavathupremkumar@mictech.edu.in,,xlsx
+24H71A0577,Gollapalli Surya Teja,CSE,gollapallisuryateja@mictech.edu.in,9666284505,xlsx
+24H71A0578,Gonela Triveni,CSE,gonelatriveni@mictech.edu.in,9032918332,xlsx
+24H71A0579,Gunadala Sandeep,CSE,gunadalasandeep@mictech.edu.in,9849156953,xlsx
+24H71A0580,Guntupalli Usha,CSE,guntupalliusha@mictech.edu.in,8074394789,xlsx
+24H71A0581,Illipilli Byula,CSE,illipillibyula@mictech.edu.in,6304394245,xlsx
+24H71A0582,Kakani Purna Sekhar,CSE,kakanipurnasekhar@mictech.edu.in,9581090151,xlsx
+24H71A0583,Kambala Nandini,CSE,kambalanandini@mictech.edu.in,8317645322,xlsx
+24H71A0584,Kasireddy Kavya,CSE,kasireddykavya@mictech.edu.in,8639219520,xlsx
+24H71A0585,Katta Sri Rupa,CSE,kattasrirupa@mictech.edu.in,8142315182,xlsx
+24H71A0586,Moturi Keerthana,CSE,keerthanamoturi@mictech.edu.in,7674867679,xlsx
+24H71A0587,Kokkiligadda Manmadha Sai Krishna,CSE,kokkiligaddasaikrishna@mictech.edu.in,9347699089,xlsx
+24H71A0588,Konakalla Deepika,CSE,konakalladeepika@mictech.edu.in,8466027209,xlsx
+24H71A0589,Kongara Bhavaghna,CSE,kongarabhavaghna@mictech.edu.in,9030642756,xlsx
+24H71A0590,Kopolu Mohana Rupa,CSE,kopolumohanarupa@mictech.edu.in,6303764180,xlsx
+24H71A0591,Koppisetty Manoj,CSE,koppisettymanoj@mictech.edu.in,9502488667,xlsx
+24H71A0592,Koppu Rohitha,CSE,koppurohitha@mictech.edu.in,9849956266,xlsx
+24H71A0594,Macherla Pravallika,CSE,macherlapravallika@mictech.edu.in,9866856833,xlsx
+24H71A0595,Mada Vasudha Rani,CSE,madavasudharani@mictech.edu.in,9392362270,xlsx
+24H71A0596,Mahankali Raja Sri,CSE,mahankalirajasri@mictech.edu.in,863913275,xlsx
+24H71A0597,Martha Lakshmi Manisha,CSE,marthalakshmimanisha@mictech.edu.in,7396450995,xlsx
+24H71A0598,Mekala Shirisha Rani,CSE,mekalashirisharani@mictech.edu.in,6304837380,xlsx
+24H71A0599,Modugula Vijaya Kumari,CSE,modugulavijayakumari@mictech.edu.in,9701763837,xlsx
+24H71A05A0,Modupalli Sai,CSE,modupallisai@mictech.edu.in,6300582010,xlsx
+24H71A05A1,Mohammad Sameera Sultana,CSE,mohammadsameerasultana@mictech.edu.in,7993934379,xlsx
+24H71A05A2,Mohammad Tousif Iqbal,CSE,mohammadtousifiqbal@mictech.edu.in,6301525955,xlsx
+24H71A05A3,Muchhu Gopi Chand,CSE,muchhugopichand@mictech.edu.in,7842246745,xlsx
+24H71A05A4,Mudunury Sahithi Naga Vanditha,CSE,mudunuryvanditha@mictech.edu.in,7207311045,xlsx
+24H71A05A5,Mullangi Sreeja,CSE,mullangisreeja@mictech.edu.in,9390077032,xlsx
+24H71A05A6,Naganaboyina Bhavani,CSE,naganaboyinabhavani@mictech.edu.in,9515597765,xlsx
+24H71A05A7,Nagidi Tirumala Devi,CSE,nagiditirumaladevi@mictech.edu.in,6304766194,xlsx
+24H71A05A8,Nagiri Lakshmi Reddy,CSE,nagirilakshmireddy@mictech.edu.in,9059634859,xlsx
+24H71A05A9,Namcharla Navya Sri,CSE,namcharlanavyasri@mictech.edu.in,8125315247,xlsx
+24H71A05B0,Nangigadda Fameya Tabassum,CSE,nangigaddatabassum@mictech.edu.in,7207131168,xlsx
+24H71A05B1,Nunnagoppala Durga Prasad,CSE,nunnagoppaladurgaprasad@mictech.edu.in,7670955496,xlsx
+24H71A05B2,Nuthi Anitha,CSE,nuthianitha@mictech.edu.in,9014712156,xlsx
+24H71A05B3,Pagadala Vijay Kumar,CSE,pagadalavijaykumar@mictech.edu.in,6303255459,xlsx
+24H71A05B4,Paritala Prabhavathi,CSE,paritalaprabhavathi@mictech.edu.in,6303172918,xlsx
+24H71A05B5,Paturi Karthik,CSE,paturikarthik@mictech.edu.in,9542179983,xlsx
+24H71A05B6,Pedapudi Prakash,CSE,pedapudiprakash@mictech.edu.in,9392062859,xlsx
+24H71A05B7,Pothunuri Anwitha,CSE,pothunurianwitha@mictech.edu.in,8309850468,xlsx
+24H71A05B8,Ramisetty Ravi Teja,CSE,ramisettyraviteja@mictech.edu.in,6300071363,xlsx
+24H71A05B9,Ramisetty Ujwala Sri Sukrutha,CSE,ramisettyujwalasrisukrutha@mictech.edu.in,9391164337,xlsx
+24H71A05C0,Seethala Mounika,CSE,seethalamounika@mictech.edu.in,6301096932,xlsx
+24H71A05C1,Shahapuram Harshitha,CSE,shahapuramharshitha@mictech.edu.in,9553636109,xlsx
+24H71A05C2,Shaik Ahmed Ali,CSE,shaikahmedali@mictech.edu.in,7675926857,xlsx
+24H71A05C3,Shaik Saleem,CSE,shaiksaleem@mictech.edu.in,9494336939,xlsx
+24H71A05C4,Sunkara Venkata Prudhvi,CSE,sunkaravenkataprudhvi@mictech.edu.in,9704967922,xlsx
+24H71A05C5,Talluri Prasanth Raj,CSE,talluriprasanthraj@mictech.edu.in,8919951363,xlsx
+24H71A05C6,Thumati Naveen,CSE,thumatinaveen@mictech.edu.in,9182068158,xlsx
+24H71A05C7,Tummala Nagavendra Babu,CSE,tummalanagavendrababu@mictech.edu.in,8374594797,xlsx
+24H71A05C8,Uppala Priyanka,CSE,uppalapriyanka@mictech.edu.in,7675046738,xlsx
+24H71A05D0,Vemana Pushmitha,CSE,vemanapushmitha@mictech.edu.in,9391400243,xlsx
+24H71A05D1,Vemavarapu Avinash,CSE,vemavarapuavinash@mictech.edu.in,7416187527,xlsx
+24H71A05D2,Ammineni Bhargavi,CSE,amminenibhargavi@mictech.edu.in,7780715266,xlsx
+24H71A05D3,Annamdasu Bhavya Saimani,CSE,annamdasubhavyasaimani@mictech.edu.in,7386887552,xlsx
+24H71A05D4,B Harish,CSE,bharish@mictech.edu.in,7396641069,xlsx
+24H71A05D5,Banavathu Madhavi,CSE,banavathumadhavi@mictech.edu.in,8790899854,xlsx
+24H71A05D6,Bathina Harshitha,CSE,bathinaharshitha@mictech.edu.in,9581439227,xlsx
+24H71A05D7,Bolagani Pujitha,CSE,bolaganipujitha@mictech.edu.in,8179144124,xlsx
+24H71A05D8,Boppana Sai Ram,CSE,boppanasairam@mictech.edu.in,9949008207,xlsx
+24H71A05D9,Botsa Bala Chandra Sekhar,CSE,botsabalachandrasekhar@mictech.edu.in,9000899581,xlsx
+24H71A05E0,Chalamala Yasasri,CSE,chalamalayasasri@mictech.edu.in,9573743849,xlsx
+24H71A05E1,Chanamolu Jagadeesh,CSE,chanamolujagadeesh@mictech.edu.in,8367655439,xlsx
+24H71A05E2,Chinni Karthik,CSE,chinnikarthik@mictech.edu.in,9866126541,xlsx
+24H71A05E3,Damala Meghana,CSE,damalameghana@mictech.edu.in,9052137094,xlsx
+24H71A05E4,Dasika Venkata Sri Valli Datta Vyshnavi,CSE,dasikavyshnavi@mictech.edu.in,9848905177,xlsx
+24H71A05E5,Dhanekula Bharathi,CSE,dhanekulabharathi@mictech.edu.in,7396475752,xlsx
+24H71A05E6,Gadde Varsha,CSE,gaddevarsha@mictech.edu.in,9391520545,xlsx
+24H71A05E7,Gadicharla Sri Harsha Niharika,CSE,gadicharlaniharika@mictech.edu.in,9182807349,xlsx
+24H71A05E8,Gandham Mohitha Naga Sai,CSE,gandhammohithanagasai@mictech.edu.in,7396055687,xlsx
+24H71A05E9,Gangisetti Durga Pavan Tej,CSE,gangisettidurgapavantej@mictech.edu.in,7671919160,xlsx
+24H71A05F0,Gonela Balamastanayya,CSE,gonelabalamastanayya@mictech.edu.in,7569524657,xlsx
+24H71A05F1,Gopalam Reshma Kumari,CSE,gopalamreshmakumari@mictech.edu.in,8328440446,xlsx
+24H71A05F2,Inapanurthi Koresh Raju,CSE,inapanurthikoreshraju@mictech.edu.in,6303123754,xlsx
+24H71A05F3,Ippili Vasanthi,CSE,ippilivasanthi@mictech.edu.in,9963099129,xlsx
+24H71A05F4,Jakkireddy Bharath Reddy,CSE,jakkireddybharathreddy@mictech.edu.in,9182291992,xlsx
+24H71A05F5,Jonnalagadda Daniel,CSE,jonnalagaddadaniel@mictech.edu.in,6302306692,xlsx
+24H71A05F6,Karukula Lakshmi Bhargavi,CSE,karukulalakshmibhargavi@mictech.edu.in,9963507739,xlsx
+24H71A05F8,Kilaru Naga Dinesh,CSE,kilarunagadinesh@mictech.edu.in,8332992378,xlsx
+24H71A05F9,Kola Prasanna Kumar,CSE,kolaprasannakumar@mictech.edu.in,9392163244,xlsx
+24H71A05G0,Kothapalli Ashish Pranay,CSE,kothapalliashishpranay@mictech.edu.in,9676476104,xlsx
+24H71A05G1,Kovvuri Harshavardhan,CSE,kovvuriharshavardhan@mictech.edu.in,9390674491,xlsx
+24H71A05G2,Mahanthi Durga Prasad,CSE,mahanthidurgaprasad@mictech.edu.in,9381059843,xlsx
+24H71A05G3,Malineni Khyathi Sree,CSE,malinenikhyathisree@mictech.edu.in,9381753743,xlsx
+24H71A05G4,Manda Koteswara Rao,CSE,mandakoteswararao@mictech.edu.in,9392448871,xlsx
+24H71A05G5,Meegada Devika,CSE,meegadadevika@mictech.edu.in,9985933990,xlsx
+24H71A05G6,Mohammad Tehseen,CSE,mohammadtehseen@mictech.edu.in,8106836445,xlsx
+24H71A05G7,Moruboyina Sujithasri,CSE,moruboyinasujithasri@mictech.edu.in,7569537265,xlsx
+24H71A05G8,Mulakalapalli Bhanu Sri Pavan,CSE,mulakalapallipavan@mictech.edu.in,9346138158,xlsx
+24H71A05G9,Muppuri Sai Murali,CSE,muppurisaimurali@mictech.edu.in,9515339794,xlsx
+24H71A05H0,Nallani Dasaradh,CSE,nallanidasaradh@mictech.edu.in,9866744158,xlsx
+24H71A05H1,Pillutla Tanuja,CSE,pillutlatanuja@mictech.edu.in,8106578041,xlsx
+24H71A05H2,Pinnam Vaishnavi,CSE,pinnamvaishnavi@mictech.edu.in,6304535322,xlsx
+24H71A05H3,Pogula Jyothirmai,CSE,pogulajyothirmai@mictech.edu.in,8977420270,xlsx
+24H71A05H4,Prudhivi Bhavya Sri,CSE,prudhivibhavyasri@mictech.edu.in,8523820492,xlsx
+24H71A05H6,Ramisetty Pavan,CSE,ramisettypavan@mictech.edu.in,9573335436,xlsx
+24H71A05H7,Seelam Tejashu,CSE,seelamtejashu@mictech.edu.in,6300844468,xlsx
+24H71A05H8,Shaik Fakruddin,CSE,shaikfakruddin@mictech.edu.in,9703819292,xlsx
+24H71A05H9,Shaik Mabu Subhani,CSE,shaikmabusubhani@mictech.edu.in,9032303654,xlsx
+24H71A05I0,Shaik Nadeem Ahammad,CSE,shaiknadeemahammad@mictech.edu.in,6300778749,xlsx
+24H71A05I1,Shaik Nagul Meerasa,CSE,shaiknagulmeerasa@mictech.edu.in,7673984833,xlsx
+24H71A05I2,Shaik Rubeena,CSE,shaikrubeena@mictech.edu.in,9014976236,xlsx
+24H71A05I3,Shaik Safiulla,CSE,shaiksafiulla@mictech.edu.in,8688217247,xlsx
+24H71A05I4,Shaik Saidulu,CSE,shaiksaidulu@mictech.edu.in,7207048917,xlsx
+24H71A05I5,Shaik Samirudin,CSE,shaiksamirudin@mictech.edu.in,9948715241,xlsx
+24H71A05I6,Songa Santhosh,CSE,songasanthosh@mictech.edu.in,9912198777,xlsx
+24H71A05I8,Tamma Durga Sai Reddy,CSE,tammasaireddy@mictech.edu.in,7989064772,xlsx
+24H71A05I9,Thota Druthi,CSE,thotadruthi@mictech.edu.in,8309526123,xlsx
+24H71A05J0,Toka Nani,CSE,tokanani@mictech.edu.in,9912832776,xlsx
+24H71A05J1,Tupakula Satish,CSE,tupakulasatish@mictech.edu.in,7601069922,xlsx
+24H71A05J2,Vanguri Ratna Babu,CSE,vanguriratnababu@mictech.edu.in,8317617239,xlsx
+24H71A05J4,Yalamandala Mohana Krishna,CSE,yalamandalamohankrishna@mictech.edu.in,9912448422,xlsx
+24H71A05J5,Yatagiri Anjali,CSE,yatagirianjali@mictech.edu.in,7842443069,xlsx
+24H71A05J6,Yesupogu Mercy,CSE,yesupogumercy@mictech.edu.in,8639432816,xlsx
+24H71A05J7,Adapala Chiranjeevi,CSE,adapalachiranjeevi@mictech.edu.in,7780655528,xlsx
+24H71A05J8,Baluguri Vinay,CSE,balugurivinay@mictech.edu.in,7801059055,xlsx
+24H71A05J9,Bandi Hari Vamsinath,CSE,bandiharivamsinath@mictech.edu.in,7075462349,xlsx
+24H71A05K0,Bellamkonda Nithin Chakravarthi,CSE,bellamkondanithin@mictech.edu.in,8074626565,xlsx
+24H71A05K1,Betanabotla Bhavya Naga Satya Deepika,CSE,betanabotladeepika@mictech.edu.in,7842735635,xlsx
+24H71A05K2,Challagulla Siva Niharika,CSE,challagullasivaniharika@mictech.edu.in,8520037062,xlsx
+24H71A05K3,Cherukuri Gowtham,CSE,cherukurigowtham@mictech.edu.in,9078289666,xlsx
+24H71A05K4,Damarla Shalini,CSE,damarlashalini@mictech.edu.in,7013436386,xlsx
+24H71A05K5,Dareddy Narasimha Reddy,CSE,dareddynarasimhareddy@mictech.edu.in,7997013481,xlsx
+24H71A05K6,Dasari Srinivas,CSE,dasarisrinivas@mictech.edu.in,9110518567,xlsx
+24H71A05K7,Devarapalli Gopala Krishna,CSE,devarapalligopalakrishna@mictech.edu.in,7569656173,xlsx
+24H71A05K8,Dhone Durga Venkata Naga Vaishnavi,CSE,dhonevishnavi@mictech.edu.in,9391522209,xlsx
+24H71A05K9,Dodda Sneha Malathi,CSE,doddamalathi@mictech.edu.in,9849473975,xlsx
+24H71A05L0,Dommeti Subhakar,CSE,dommetisubhakar@mictech.edu.in,7386263249,xlsx
+24H71A05L1,Gadde Mani Govardhan,CSE,gaddemanigovardhan@mictech.edu.in,8185003991,xlsx
+24H71A05L2,Gogineni Sidhardha,CSE,goginenisidhardha@mictech.edu.in,9392764578,xlsx
+24H71A05L3,Gorsa Ashwitha,CSE,gorsaashwitha@mictech.edu.in,9989897362,xlsx
+24H71A05L4,Kaligotla Tarun Kumar,CSE,kaligotlatarunkumar@mictech.edu.in,9381437161,xlsx
+24H71A05L5,Kalyanam Anjali,CSE,kalyanamanjali@mictech.edu.in,8367241322,xlsx
+24H71A05L6,Kanala Eswari,CSE,kanalaeswari@mictech.edu.in,8919520691,xlsx
+24H71A05L7,Kotha Pallavi,CSE,kothapallavi@mictech.edu.in,9959735388,xlsx
+24H71A05L8,Kunda Aakash,CSE,kundaaakash@mictech.edu.in,9701310619,xlsx
+24H71A05L9,Kundeti Naga Siva Kumar,CSE,kundetinagasivakumar@mictech.edu.in,9398250255,xlsx
+24H71A05M0,Kuraganti Koteswara Rao,CSE,kuragantikoteswararao@mictech.edu.in,7816027695,xlsx
+24H71A05M1,Maddavarapu Sri Lakshmi Prasanna,CSE,maddavarapuprasanna@mictech.edu.in,6305450797,xlsx
+24H71A05M2,Maddigunta Anil Kumar,CSE,maddiguntaanilkumar@mictech.edu.in,8688955971,xlsx
+24H71A05M3,Mareedu Pavani,CSE,mareedupavani@mictech.edu.in,8977234793,xlsx
+24H71A05M4,Modepalli Gayathri Gopika,CSE,modepalligayathri@mictech.edu.in,9666906539,xlsx
+24H71A05M5,Moturi Neeraja,CSE,moturineeraja@mictech.edu.in,9182264488,xlsx
+24H71A05M6,Mule Lahari,CSE,mulelahari@mictech.edu.in,8341624389,xlsx
+24H71A05M7,Murala Durga Sai Charan,CSE,muraladurgasaicharan@mictech.edu.in,8309413087,xlsx
+24H71A05M8,Muthyala Niharika,CSE,muthyalaniharika@mictech.edu.in,9963367423,xlsx
+24H71A05M9,Mutyaboina Bhuvana,CSE,mutyaboinabhuvana@mictech.edu.in,6300577726,xlsx
+24H71A05N0,Nadiminti Lalitha Syamala,CSE,nadimintisyamala@mictech.edu.in,8074292728,xlsx
+24H71A05N1,Nagavarapu Chanikya,CSE,nagavarapuchanikya@mictech.edu.in,8978871556,xlsx
+24H71A05N2,Nettem Mani Sankar,CSE,nettemmanisankar@mictech.edu.in,7386285695,xlsx
+24H71A05N4,Papaganti Sowmyasree,CSE,papagantisowmyasree@mictech.edu.in,9652834078,xlsx
+24H71A05N5,Parasa Surendra Babu,CSE,parasasurendrababu@mictech.edu.in,7675928667,xlsx
+24H71A05N6,Patnana Meghana,CSE,patnanameghana@mictech.edu.in,7013723313,xlsx
+24H71A05N7,Pattan Hashma,CSE,pattanhashma@mictech.edu.in,9063634301,xlsx
+24H71A05N8,Penugonda Chandra Shekar Reddy,CSE,penugondachandrashekar@mictech.edu.in,9550465989,xlsx
+24H71A05N9,Peram Poorna Chandra Sekhar Reddy,CSE,peramchandrasekhar@mictech.edu.in,9182777316,xlsx
+24H71A05O0,Pilli Naga Venkata Nithish,CSE,pillinagavenkatanithish@mictech.edu.in,9440144640,xlsx
+24H71A05O1,Ponnapati Deepthi,CSE,ponnapatideepthi@mictech.edu.in,9347195576,xlsx
+24H71A05O2,Posam Naga Pavan,CSE,posamnagapavan@mictech.edu.in,8688983551,xlsx
+24H71A05O4,Sanapala Sameera,CSE,sanapalasameera@mictech.edu.in,7013998908,xlsx
+24H71A05O5,Sangepu Susmitha,CSE,sangepususmitha@mictech.edu.in,9052068966,xlsx
+24H71A05O6,Shaik Irshad Ahmad,CSE,shaikirshadahmad@mictech.edu.in,7569595240,xlsx
+24H71A05O7,Shaik Ishajuveriya,CSE,shaikishajuveriya@mictech.edu.in,9676122893,xlsx
+24H71A05O8,Shaik Moumin Basha,CSE,shaikmouminbasha@mictech.edu.in,7981434393,xlsx
+24H71A05O9,Shaik Shabana,CSE,shaikshabana@mictech.edu.in,8331828895,xlsx
+24H71A05P0,Sunkari Siva Krishna,CSE,sunkarisivakrishna@mictech.edu.in,9390019395,xlsx
+24H71A05P1,Syed Afroz,CSE,syedafroz@mictech.edu.in,6305312142,xlsx
+24H71A05P2,Tadepalli Lakshmi Devi,CSE,tadepallilakshmidevi@mictech.edu.in,9177325027,xlsx
+24H71A05P3,Thripurani Rajesh,CSE,thripuranirajesh@mictech.edu.in,6309612716,xlsx
+24H71A05P4,Timmana Chaitanya,CSE,timmanachaitanya@mictech.edu.in,8121046399,xlsx
+24H71A05P5,Ummadi Anusha,CSE,ummadianusha@mictech.edu.in,9390617809,xlsx
+24H71A05P6,Varikallu Priyanka,CSE,varikallupriyanka@mictech.edu.in,9398961394,xlsx
+24H71A05P7,Veerapaneni Hemanth Chandra Kiran,CSE,veerapanenikiran@mictech.edu.in,9392138931,xlsx
+24H71A05P8,Yada Pavan Kumar Sai Raja V N D S R K,CSE,yadapavankumar@mictech.edu.in,7995937440,xlsx
+24H71A05P9,Yadala Navadeep Kumar,CSE,yadalanavadeepkumar@mictech.edu.in,8143562939,xlsx
+24H71A05Q0,Yadam Gopi Krishna,CSE,yadamgopikrishna@mictech.edu.in,6281415416,xlsx
+24H71A05Q1,Yalla Winitha,CSE,yallawinitha@mictech.edu.in,8688379545,xlsx
+24H71A1201,Akurati Venkata Pramod Kumar,IT,akurativenkatapramod@mictech.edu.in,9492282859,xlsx
+24H71A1202,Bandaravuri Mounika,IT,bandaravurimounika@mictech.edu.in,9398458667,xlsx
+24H71A1203,Bandi Sailaja,IT,bandisailaja@mictech.edu.in,9985340014,xlsx
+24H71A1204,Batchu Divyasri,IT,batchudivyasri@mictech.edu.in,9963094374,xlsx
+24H71A1205,Battula Manasa,IT,battulamanasa@mictech.edu.in,9121673862,xlsx
+24H71A1206,Bodduluri Satyanarayana,IT,boddulurisatyanarayana@mictech.edu.in,8688005546,xlsx
+24H71A1207,Chanumolu Lakshmi Lavanya,IT,chanumolulavanya@mictech.edu.in,7569461569,xlsx
+24H71A1208,Chilakapati Mahitha,IT,chilakapatimahitha@mictech.edu.in,9515380249,xlsx
+24H71A1209,Chintala Sai Santhosh,IT,chintalasaisanthosh@mictech.edu.in,,xlsx
+24H71A1210,Darise Sandya,IT,darisesandya@mictech.edu.in,7672013338,xlsx
+24H71A1211,Dasari Sowjanya,IT,dasarisowjanya@mictech.edu.in,9949731893,xlsx
+24H71A1212,Devanaboyina Pavan Kumar,IT,devanaboyinapavankumar@mictech.edu.in,9959466912,xlsx
+24H71A1213,Dondeti Kusuma Swetha,IT,dondetikusumaswetha@mictech.edu.in,9866749441,xlsx
+24H71A1214,Doradla Dhatri Lakshmi,IT,doradladhatrilakshmi@mictech.edu.in,9381395839,xlsx
+24H71A1215,Ginjupalli Sumanth,IT,ginjupallisumanth@mictech.edu.in,6301702651,xlsx
+24H71A1216,Godavarthi Subhash,IT,godavarthisubhash@mictech.edu.in,9848692988,xlsx
+24H71A1217,Golleru Chaitanya Krishna,IT,golleruchaitanyakrishna@mictech.edu.in,9000523211,xlsx
+24H71A1218,Gonugunta Lakshmi Sravanthi,IT,gonuguntasravanthi@mictech.edu.in,7569203037,xlsx
+24H71A1219,Gorrepati Sandhya,IT,gorrepatisandhya@mictech.edu.in,,xlsx
+24H71A1220,Gunti Gowtham,IT,guntigowtham@mictech.edu.in,9391689996,xlsx
+24H71A1221,Gunukula Sri Haripriya,IT,gunukulasriharipriya@mictech.edu.in,8328433392,xlsx
+24H71A1222,Imandhi Jaya Karthik,IT,imandhijayakarthik@mictech.edu.in,9063682384,xlsx
+24H71A1223,Jasthi Arun,IT,jasthiarun@mictech.edu.in,8463900478,xlsx
+24H71A1224,Jonnalagadda Sree ram,IT,jonnalagaddasreeram@mictech.edu.in,7661818755,xlsx
+24H71A1225,Kalavala Geethika,IT,kalavalageethika@mictech.edu.in,8639114017,xlsx
+24H71A1226,Kalyanam Saranya,IT,kalyanamsaranya@mictech.edu.in,9014535000,xlsx
+24H71A1227,Kammili Mohana Rupa,IT,kammilimohanarupa@mictech.edu.in,9494545791,xlsx
+24H71A1228,Kanakapudi Kalyani,IT,kanakapudikalyani@mictech.edu.in,9346341756,xlsx
+24H71A1229,Kankata Jayakrishna,IT,kankatajayakrishna@mictech.edu.in,9030052436,xlsx
+24H71A1230,Karaka Chinni Pavani,IT,karakachinnipavani@mictech.edu.in,9392360152,xlsx
+24H71A1231,Kommirisetti Sai Teja,IT,kommirisettisaiteja@mictech.edu.in,6301711723,xlsx
+24H71A1232,Maka Rohith Naga Chandu,IT,makarohithnagachandu@mictech.edu.in,7013237191,xlsx
+24H71A1233,Malluri Gowtham,IT,mallurigowtham@mictech.edu.in,9963094374,xlsx
+24H71A1234,Mamidi Hima,IT,mamidihima@mictech.edu.in,6300013873,xlsx
+24H71A1235,Mukkapati Yasaswani,IT,mukkapatiyasaswani@mictech.edu.in,6305345095,xlsx
+24H71A1236,Mulagada Kusuma Priya,IT,mulagadakusumapriya@mictech.edu.in,9701898663,xlsx
+24H71A1237,Musunuri Samanth,IT,musunurisamanth@mictech.edu.in,9550456884,xlsx
+24H71A1238,Nalli lakshmi Sujan,IT,nallilakshmisujan@mictech.edu.in,9182151988,xlsx
+24H71A1239,Pillalamarri Pavan Sai,IT,pillalamarripavansai@mictech.edu.in,9154510630,xlsx
+24H71A1240,Pinnelli Naga Manikanta,IT,pinnellinagamanikanta@mictech.edu.in,7416889026,xlsx
+24H71A1241,Rangu Chetana Sai,IT,ranguchetanasai@mictech.edu.in,8106569908,xlsx
+24H71A1242,Rapolu Sri Venkata Naga Suvarna,IT,rapolusuvarna@mictech.edu.in,9490613689,xlsx
+24H71A1243,Ravuri Devika,IT,ravuridevika@mictech.edu.in,9014307761,xlsx
+24H71A1244,Salika Vaishnavi,IT,salikavaishnavi@mictech.edu.in,6305100508,xlsx
+24H71A1245,Sangepu Sai Krishna,IT,sangepusaikrishna@mictech.edu.in,,xlsx
+24H71A1246,Sanneboina Satish,IT,sanneboinasatish@mictech.edu.in,6302328871,xlsx
+24H71A1247,Shaik Farheen,IT,shaikfarheen@mictech.edu.in,7675820421,xlsx
+24H71A1248,Shaik Gousia Samdani,IT,shaikgousiasamdani@mictech.edu.in,9491427978,xlsx
+24H71A1249,Shaik Jabeer Pasha,IT,shaikjabeerpasha@mictech.edu.in,7780565454,xlsx
+24H71A1250,Shaik Jafreen Khan,IT,shaikjafreenkhan@mictech.edu.in,7013615805,xlsx
+24H71A1251,Shaik Mahamad Ashfa,IT,shaikmahamadashfa@mictech.edu.in,7680844896,xlsx
+24H71A1252,Shaik Sumayya Begum,IT,shaiksumayyabegum@mictech.edu.in,9391435475,xlsx
+24H71A1253,Sikha Pranith,IT,sikhapranith@mictech.edu.in,8374436168,xlsx
+24H71A1254,Suvarnakanti Bala Aparna,IT,suvarnakantiaparna@mictech.edu.in,7075292587,xlsx
+24H71A1255,Syed Khaja Mohiddin,IT,syedkhajamohiddin@mictech.edu.in,7207398563,xlsx
+24H71A1256,Tangellamudi Tejaswini,IT,tangellamuditejaswini@mictech.edu.in,9849572809,xlsx
+24H71A1257,Thayee Anusha,IT,thayeeanusha@mictech.edu.in,9985964584,xlsx
+24H71A1258,Sai Vinay Thota,IT,thotasaivinay@mictech.edu.in,8555813935,xlsx
+24H71A1259,Turaka Dharani,IT,turakadharani@mictech.edu.in,9346371878,xlsx
+24H71A1260,Thumma Rakesh,IT,thummarakesh@mictech.edu.in,7794937278,xlsx
+24H71A1261,Ummineni Nagatejasree,IT,ummineninagatejasree@mictech.edu.in,9494384474,xlsx
+24H71A1262,Viswanadhapalli Lahari,IT,viswanadhapallilahari@mictech.edu.in,9494495451,xlsx
+24H71A1263,Vutukuri Venkata Sai Maheswara Yasaswi,IT,vutukuriyasaswi@mictech.edu.in,9701940532,xlsx
+24H71A1264,Yanala Akash,IT,yanalaakash@mictech.edu.in,9440174334,xlsx
+24H71A1265,Adusumalli Jagruthi,IT,adusumallijagruthi@mictech.edu.in,9441851275,xlsx
+24H71A1266,Akurathi Naga Harsha,IT,akurathinagaharsha@mictech.edu.in,7539905277,xlsx
+24H71A1267,Arepalli Hema Madhuri,IT,arepallihemamadhuri@mictech.edu.in,9963670501,xlsx
+24H71A1268,Bandarupalli Kusuma,IT,bandarupallikusuma@mictech.edu.in,7075662274,xlsx
+24H71A1269,Battula Mahesh,IT,battulamahesh@mictech.edu.in,8341457479,xlsx
+24H71A1270,Bhimavarapu Surendranath Benarji,IT,bhimavarapubenarji@mictech.edu.in,8328352411,xlsx
+24H71A1271,Bhusani Kousalya,IT,bhusanikousalya@mictech.edu.in,6300523493,xlsx
+24H71A1272,Billu Pujitha,IT,billupujitha@mictech.edu.in,8688853401,xlsx
+24H71A1273,Bommakanti Praveen,IT,bommakantipraveen@mictech.edu.in,9966162155,xlsx
+24H71A1274,Boni Pavan,IT,bonipavan@mictech.edu.in,9347805071,xlsx
+24H71A1275,Borra Lavanya,IT,borralavanya@mictech.edu.in,7075631122,xlsx
+24H71A1276,Challa Lakshmi Narayana,IT,challalakshminarayana@mictech.edu.in,9381695038,xlsx
+24H71A1277,Chodisetti Akshitha,IT,chodisettiakshitha@mictech.edu.in,9542512297,xlsx
+24H71A1278,Darla Nandini,IT,darlanandini@mictech.edu.in,7660076677,xlsx
+24H71A1279,Dasari Srinivas,IT,dasarisrinivas@mictech.edu.in,9392415609,xlsx
+24H71A1280,Done Kartheek,IT,donekartheek@mictech.edu.in,,xlsx
+24H71A1281,Durgam Daivik Sai,IT,durgamdaiviksai@mictech.edu.in,7893480138,xlsx
+24H71A1282,Gadde Manga Tayaru,IT,gaddemangatayaru@mictech.edu.in,9502351320,xlsx
+24H71A1283,Gudapati Lakshmi Tirupathamma,IT,gudapatitirupathamma@mictech.edu.in,9032912430,xlsx
+24H71A1284,Gummadi Pranathi,IT,gummadipranathi@mictech.edu.in,7032914416,xlsx
+24H71A1285,Gunnam Sudhir,IT,gunnamsudhir@mictech.edu.in,8919882181,xlsx
+24H71A1286,Gunturu Venkata Naga Sai,IT,gunturuvenkatanagasai@mictech.edu.in,7075182739,xlsx
+24H71A1287,Kambampati Ramu,IT,kambampatiramu@mictech.edu.in,9885895537,xlsx
+24H71A1288,Katta Poojitha,IT,kattapoojitha@mictech.edu.in,9949260998,xlsx
+24H71A1289,Khandapu Mounika,IT,khandapumounika@mictech.edu.in,,xlsx
+24H71A1290,Killada Ramu,IT,killadaramu@mictech.edu.in,7893602204,xlsx
+24H71A1291,Konangi Udaya Srinu,IT,konangiudayasrinu@mictech.edu.in,9398584591,xlsx
+24H71A1292,Kopuri Manoj Kumar,IT,kopurimanojkumar@mictech.edu.in,9515563656,xlsx
+24H71A1293,Kothapalli Nikhil Kumar,IT,kothapallinikhilkumar@mictech.edu.in,8688005546,xlsx
+24H71A1294,Kotikalapudi Uma Devi,IT,kotikalapudiumadevi@mictech.edu.in,7095312115,xlsx
+24H71A1295,Kovuri Avinash,IT,kovuriavinash@mictech.edu.in,9490568868,xlsx
+24H71A1296,Maginam Naga Sri Hari,IT,maginamnagasrihari@mictech.edu.in,7989356346,xlsx
+24H71A1297,Malaji Soniya,IT,malajisoniya@mictech.edu.in,9391502335,xlsx
+24H71A1298,Malempati Divya Sri,IT,malempatidivyasri@mictech.edu.in,6303179216,xlsx
+24H71A1299,Mallempudi Upendra,IT,mallempudiupendra@mictech.edu.in,6301711723,xlsx
+24H71A12A0,Mellempudi Rajamanikanta,IT,mallempudirajamanikanta@mictech.edu.in,7981550443,xlsx
+24H71A12A1,Menapati Prudvi Raj,IT,menapatiprudviraj@mictech.edu.in,9346304816,xlsx
+24H71A12A2,Mothukuri Reshma Sri,IT,mothukurireshmasri@mictech.edu.in,9154205233,xlsx
+24H71A12A3,Nagulagani Sai Venkat,IT,nagulaganisaivenkat@mictech.edu.in,9346338715,xlsx
+24H71A12A4,Nagulapati Tarun,IT,nagulapatitarun@mictech.edu.in,7569841312,xlsx
+24H71A12A5,Nallam Bunny Sri Priya,IT,nallambunnysripriya@mictech.edu.in,8977426384,xlsx
+24H71A12A6,Padala Ritika Lakshmi,IT,padalaritikalakshmi@mictech.edu.in,9030658204,xlsx
+24H71A12A7,Pallepogu Kalyan,IT,pallepogukalyan@mictech.edu.in,7569583872,xlsx
+24H71A12A8,Pandi Deepika,IT,pandideepika@mictech.edu.in,9989508146,xlsx
+24H71A12A9,Peram Ramana Reddy,IT,peramramanareddy@mictech.edu.in,8688011026,xlsx
+24H71A12B0,Pidatala Lakshmi Prasanna,IT,pidatalalakshmiprasanna@mictech.edu.in,7780118487,xlsx
+24H71A12B1,Ponnaganti Manasa Harshini,IT,ponnagantimanasaharshini@mictech.edu.in,8328285581,xlsx
+24H71A12B2,Pulicharla Bhuvana Naga Lakshmi,IT,pulicharlanagalakshmi@mictech.edu.in,9949675667,xlsx
+24H71A12B3,Saggurthi Venkata Subramaneyam,IT,saggurthisubramaneyam@mictech.edu.in,7396629821,xlsx
+24H71A12B4,Sampasala Vinay Kumar,IT,sampasalavinaykumar@mictech.edu.in,8463900478,xlsx
+24H71A12B5,Sarika Akhil,IT,sarikaakhil@mictech.edu.in,6305500440,xlsx
+24H71A12B6,Shaik Akbar Saheb,IT,shaikakbarsaheb@mictech.edu.in,9701959456,xlsx
+24H71A12B7,Shaik Haseena,IT,shaikhaseena@mictech.edu.in,8121843288,xlsx
+24H71A12B8,Shaik Kasab Fathima,IT,shaikkasabfathima@mictech.edu.in,9985882317,xlsx
+24H71A12B9,Surati Lalitha Devi,IT,suratilalithadevi@mictech.edu.in,9704418894,xlsx
+24H71A12C0,Suravarapu Rohith,IT,suravarapurohith@mictech.edu.in,8190810088,xlsx
+24H71A12C1,Suruge Lakshmi Prasanna,IT,surugelakshmiprasanna@mictech.edu.in,8106149822,xlsx
+24H71A12C2,Tadepalli Rama Devi,IT,tadepalliramadevi@mictech.edu.in,9849280527,xlsx
+24H71A12C3,Tangellamudi Priya Haasini,IT,tangellamudipriyahaasini@mictech.edu.in,9866298952,xlsx
+24H71A12C4,Tanneru Ramu,IT,tanneruramu@mictech.edu.in,9951979239,xlsx
+24H71A12C5,Thammisetty Sri Akshaya,IT,thammisettysriakshaya@mictech.edu.in,7095135195,xlsx
+24H71A12C6,Thogati Geethika,IT,thogatigeethika@mictech.edu.in,8639169633,xlsx
+24H71A12C7,Thogati Prem Sagar,IT,thogatipremsagar@mictech.edu.in,9390245788,xlsx
+24H71A12C8,Thota Vinay kumar,IT,thotavinaykumar@mictech.edu.in,9391698205,xlsx
+24H71A12C9,Varigalla Naveen,IT,varigallanaveen@mictech.edu.in,7013943571,xlsx
+24H71A12D0,Yarram Tarun,IT,yarramtarun@mictech.edu.in,8555813935,xlsx
+24H75A0101,Kalasani Aravind,CE,kalasaniaravind@mictech.edu.in,8688472839,pdf
+24H75A0102,Munagala Ujwal,CE,munagalaujwal@mictech.edu.in,9441307909,pdf
+24H75A0103,Puppala Poorna Sai Teja Manikanta,CE,puppalapsaitejam@mictech.edu.in,7780475800,pdf
+24H75A0104,Shaik Abdul Rahaman,CE,shaikabrahaman@mictech.edu.in,9676227890,pdf
+24H75A0106,Tavva Maheswara Reddy,CE,tavvamaheswarareddy@mictech.edu.in,9014784337,pdf
+24H75A0202,Arepalli Karthik,EEE,arepallikarthik@mictech.edu.in,9391536025,pdf
+24H75A0203,Avvuru Bhanuteja,EEE,avvurubhanuteja@mictech.edu.in,9492241312,pdf
+24H75A0204,Bandrapalli Navadeep,EEE,bandrapallinavadeep@mictech.edu.in,7382398665,pdf
+24H75A0205,Bhukya Nagababu,EEE,bhukyanagababu@mictech.edu.in,7780302823,pdf
+24H75A0206,Bondalapati Santhosh,EEE,bondalapatisanthosh@mictech.edu.in,6300302054,pdf
+24H75A0207,Chalamalasetti Pardhu,EEE,chalamalasettipardhu@mictech.edu.in,9553189172,pdf
+24H75A0208,Chava Hanish,EEE,chavahanish@mictech.edu.in,9391636673,pdf
+24H75A0209,Chilaka VinayKumar,EEE,chilakavinaykumar@mictech.edu.in,9296953602,pdf
+24H75A0210,Goditala Venkateswarlu,EEE,goditalavenkateswarlu@mictech.edu.in,8919127981,pdf
+24H75A0211,Goli Om Prakash Vardhan,EEE,goliompvardhan@mictech.edu.in,9704812898,pdf
+24H75A0212,Gudaparthi Siva,EEE,gudaparthisiva@mictech.edu.in,7386933817,pdf
+24H75A0213,Gude Praveen Kumar,EEE,gudepraveenkumar@mictech.edu.in,7032509485,pdf
+24H75A0214,Gurram Anjaneya Prasad,EEE,gurramanjaneyaprasad@mictech.edu.in,9133968637,pdf
+24H75A0215,Jella Rohith Kumar,EEE,jellarohithkumar@mictech.edu.in,6303608646,pdf
+24H75A0216,Konda Anuradha,EEE,kondaanuradha@mictech.edu.in,7330848984,pdf
+24H75A0218,Lanka Venkat,EEE,lankavenkat@mictech.edu.in,7095421866,pdf
+24H75A0220,Mangisetty Naga Lakshman,EEE,mangisettynagalakshman@mictech.edu.in,7386609458,pdf
+24H75A0221,Menti Trinadh,EEE,mentitrinadh@mictech.edu.in,9502017884,pdf
+24H75A0223,Navyasri Marthi,EEE,navyasrimarthi@mictech.edu.in,9542084897,pdf
+24H75A0224,Neela Sandeep Premkumar,EEE,neelaspremkumar@mictech.edu.in,7386296879,pdf
+24H75A0225,Pallapothu Mounisha,EEE,pallapothumounisha@mictech.edu.in,8500676456,pdf
+24H75A0226,Rupana Sai Pavan,EEE,rupanasaipavan@mictech.edu.in,7981136424,pdf
+24H75A0227,Samineni Kavya,EEE,saminenikavya@mictech.edu.in,991217701,pdf
+24H75A0228,Shaik Abdul Rahim,EEE,shaikabdulrahim@mictech.edu.in,7569193738,pdf
+24H75A0229,Shaik Lal Shareef,EEE,shaiklalshareef@mictech.edu.in,9642446949,pdf
+24H75A0230,Sirikonda Naresh,EEE,sirikondanaresh@mictech.edu.in,7660051904,pdf
+24H75A0231,Sirra Nirmal Raju,EEE,sirranirmalraju@mictech.edu.in,9032900563,pdf
+24H75A0232,Tanneeru Ravindra,EEE,tanneeruravindra@mictech.edu.in,9381864445,pdf
+24H75A0233,Vallapudasu Ramesh,EEE,vallapudasuramesh@mictech.edu.in,6301948735,pdf
+24H75A0234,Yaramala Chandrika,EEE,yaramalachandrika@mictech.edu.in,6304132437,pdf
+24H75A0301,Allada Gnaneswar,ME,alladagnaneswar@mictech.edu.in,9908215994,pdf
+24H75A0302,Amarangabad Upendra Sai,ME,amarangabadupendras@mictech.edu.in,8500773011,pdf
+24H75A0303,Amballa Naga Rajesh,ME,amballanagarajesh@mictech.edu.in,9390287043,pdf
+24H75A0304,Ambati Uma Venkata Satyanarayana,ME,ambatiusatyanarayana@mictech.edu.in,7207244387,pdf
+24H75A0305,Bandaru Mukesh Krishna,ME,bandarumukeshkrishna@mictech.edu.in,6301521922,pdf
+24H75A0306,Bhimavarapu Vamsi,ME,bhimavarapuvamsi@mictech.edu.in,8367534311,pdf
+24H75A0307,Bhukya Balaram,ME,bhukyabalaram@mictech.edu.in,9618325437,pdf
+24H75A0308,Bokka Sriram Siva Ganesh,ME,bokkassivaganesh@mictech.edu.in,9573504324,pdf
+24H75A0309,Chakrapu Naga Dileep,ME,chakrapunagadileep@mictech.edu.in,9347065752,pdf
+24H75A0310,Chennuri Sathya Prakash,ME,chennurisathyaprakash@mictech.edu.in,7386063729,pdf
+24H75A0311,Dasi Ashok Babu,ME,dasiashokbabu@mictech.edu.in,8374744168,pdf
+24H75A0312,Doppalapudi Chandu,ME,doppalapudichandu@mictech.edu.in,7386452099,pdf
+24H75A0314,Garlapati Phanindra Babu,ME,garlapatiphanindrab@mictech.edu.in,9494943319,pdf
+24H75A0315,Golla Uday Kiran,ME,gollaudaykiran@mictech.edu.in,9381442165,pdf
+24H75A0316,Ippili Teja,ME,ippiliteja@mictech.edu.in,9347914388,pdf
+24H75A0317,Kachalla Govardhan,ME,kachallagovardhan@mictech.edu.in,9618621140,pdf
+24H75A0318,Kanagala Chinna,ME,kanagalachinna@mictech.edu.in,7997006830,pdf
+24H75A0319,Karothu Surya Teja,ME,karothusuryateja@mictech.edu.in,8919528295,pdf
+24H75A0320,Karrela Siva Naga Srivinay,ME,karrelasivasrivinay@mictech.edu.in,8332930535,pdf
+24H75A0321,Kondru Swamy,ME,kondruswamy@mictech.edu.in,8074960187,pdf
+24H75A0322,Kothapalli Gopi Krishna,ME,kothapalligopikrishna@mictech.edu.in,9581265782,pdf
+24H75A0323,Kottisa Sai Kiran,ME,kottisasaikiran@mictech.edu.in,6302267835,pdf
+24H75A0324,Kuna Karthikeya,ME,kunakarthikeya@mictech.edu.in,7673959845,pdf
+24H75A0325,Kunapareddy Venkateswara Rao,ME,kunapareddyvrao@mictech.edu.in,7382694249,pdf
+24H75A0327,Menda Govinda Rao,ME,mendagovindarao@mictech.edu.in,9392661411,pdf
+24H75A0328,Mohammed Rameez,ME,mohammedrameez@mictech.edu.in,8143669559,pdf
+24H75A0329,Pagidimarri Gowtham,ME,pagidimarrigowtham@mictech.edu.in,9963789706,pdf
+24H75A0330,Parupalli Shanmukasai,ME,parupallishanmukasai@mictech.edu.in,6304239534,pdf
+24H75A0331,Pennetru Kiran Naga Sai,ME,pennetrukirannagasai@mictech.edu.in,9949267417,pdf
+24H75A0332,Poolarauthu Praveen,ME,poolarauthupraveen@mictech.edu.in,9581407639,pdf
+24H75A0333,Reddy Harish,ME,reddyharish@mictech.edu.in,8125375742,pdf
+24H75A0334,Sanapathi Leela Vinodh,ME,sanapathileelavinodh@mictech.edu.in,9063286998,pdf
+24H75A0335,Sarvepalli Narasimharao,ME,sarvepallinarasimharao@mictech.edu.in,8179448868,pdf
+24H75A0336,Sathuluri Akash,ME,sathuluriakash@mictech.edu.in,8247253989,pdf
+24H75A0337,Shaik Abdul Mannan Shareef,ME,shaikmannanshareef@mictech.edu.in,9985628443,pdf
+24H75A0338,Shaik Gouse Aminuddin,ME,shaikgouseaminuddin@mictech.edu.in,7013379253,pdf
+24H75A0339,Shaik Naved Basha,ME,shaiknavedbasha@mictech.edu.in,7995955468,pdf
+24H75A0340,Veerla Hemanth Kumar,ME,veerlahemanthkumar@mictech.edu.in,8897004536,pdf
+24H75A0341,Velayudham Venkata Sai Yaswanth Kumar,ME,velayudhamvsyaswanthk@mictech.edu.in,9346500459,pdf
+24H75A0342,Velpula Murali,ME,velpulamurali@mictech.edu.in,8639269602,pdf
+24H75A0343,Yadavalli Venkata Sandeep,ME,yadavallivenkatasandeep@mictech.edu.in,7997613005,pdf
+24H75A0344,Yarlagadda Srinivas,ME,yarlagaddasrinivas@mictech.edu.in,7842690127,pdf
+24H75A0401,Aakula Dinesh,ECE,aakuladinesh@mictech.edu.in,9492977266,pdf
+24H75A0402,Aluri Veera Babu,ECE,aluriveerababu@mictech.edu.in,6303403926,pdf
+24H75A0403,Bandi Sravya,ECE,bandisravya@mictech.edu.in,8688629297,pdf
+24H75A0404,Chalamala Mahesh Babu,ECE,chalamalamaheshbabu@mictech.edu.in,6301048863,pdf
+24H75A0405,Challa Obula Reddy,ECE,challaobulareddy@mictech.edu.in,9951427541,pdf
+24H75A0406,Chintakayala Gayatri,ECE,chintakayalagayatri@mictech.edu.in,8978704767,pdf
+24H75A0407,Dharavathu Ratnakumar,ECE,dharavathuratnakumar@mictech.edu.in,8919537413,pdf
+24H75A0408,Durisetti Sai Venkata Durga Chari,ECE,durisettisaidurgachari@mictech.edu.in,6302819332,pdf
+24H75A0409,Eedulamudi Abhilash,ECE,eedulamudiabhilash@mictech.edu.in,7780464986,pdf
+24H75A0410,Gangula Naresh,ECE,gangulanaresh@mictech.edu.in,7075224235,pdf
+24H75A0411,Kamatham Venkata Ramana,ECE,kamathamvramana@mictech.edu.in,9390024332,pdf
+24H75A0412,Karanam Sandhya,ECE,karanamsandhya@mictech.edu.in,6281010145,pdf
+24H75A0413,Karri Vijay Sai,ECE,karrivijaysai@mictech.edu.in,,pdf
+24H75A0414,Malisetti Visvas,ECE,malisettivisvas@mictech.edu.in,9441632365,pdf
+24H75A0415,Mamidipalli Neha,ECE,mamidipallineha@mictech.edu.in,9063374561,pdf
+24H75A0416,Mellempudi Eswar,ECE,mellempudieswar@mictech.edu.in,8790627515,pdf
+24H75A0417,Nadikatla Sai Bhargavi,ECE,nadikatlasaibhargavi@mictech.edu.in,9618166453,pdf
+24H75A0418,Nakka Eswar Naga Chandra,ECE,nakkaeswarchandra@mictech.edu.in,8127760585,pdf
+24H75A0419,Nallagangula Teja Sree,ECE,nallagangulatejasree@mictech.edu.in,6303604973,pdf
+24H75A0420,Padilam karunakar,ECE,padilamkarunakar@mictech.edu.in,8919870045,pdf
+24H75A0421,Pathan Abdur Rehman Khan,ECE,pathanrehmankhan@mictech.edu.in,8977229093,pdf
+24H75A0422,Pedavalli Tarun,ECE,pedavallitarun@mictech.edu.in,7036681347,pdf
+24H75A0423,Puttam Vivek,ECE,puttamvivek@mictech.edu.in,9100331049,pdf
+24H75A0424,Shaik Khaja Hameeduddin,ECE,shaikkhajahameed@mictech.edu.in,9533632433,pdf
+24H75A0425,Siddamsetty Sivaji,ECE,siddamsettysivaji@mictech.edu.in,9346471877,pdf
+24H75A0426,Sundara Tejaswini,ECE,sundaratejaswini@mictech.edu.in,9290305514,pdf
+24H75A0427,Taalla Tejeswari,ECE,taallatejeswari@mictech.edu.in,7989574957,pdf
+24H75A0428,Thamarana Vanikumar,ECE,thamaranavanikumar@mictech.edu.in,9177809515,pdf
+24H75A0429,Veera Nirmal Kumar,ECE,veeranirmalkumar@mictech.edu.in,9966330046,pdf
+24H75A0430,Velagaleti Veerlankaiah,ECE,velagaletiveerlankaiah@mictech.edu.in,9391994664,pdf
+24H75A0431,Yelchuri Narendra,ECE,yelchurinarendra@mictech.edu.in,6301035065,pdf
+24H75A0501,Akunuru Sai Lakshmi Mani Deepika,CSE,akunurumanideepika@mictech.edu.in,9550025116,pdf
+24H75A0502,Bajaru Koteswara Rao,CSE,bajarukoteswararao@mictech.edu.in,9100469887,pdf
+24H75A0503,Damarla Mohith Sai,CSE,damarlamohithsai@mictech.edu.in,9652687898,pdf
+24H75A0504,Dogiparthi Priyanka,CSE,dogiparthipriyanka@mictech.edu.in,9381992574,pdf
+24H75A0505,Ginnela Surya Prabhakar,CSE,ginnelasuryaprabhakar@mictech.edu.in,8790470278,pdf
+24H75A0506,Guthikonda Rupavathi,CSE,guthikondarupavathi@mictech.edu.in,9550465690,pdf
+24H75A0507,Javvadi Mahith Sai,CSE,javvadimahithsai@mictech.edu.in,9177867603,pdf
+24H75A0508,Katakam Durga Siva Sai Karthik Kumar,CSE,katakamkarthikk@mictech.edu.in,8688644110,pdf
+24H75A0509,Madala Nanda Gopal,CSE,madalanandagopal@mictech.edu.in,7382536627,pdf
+24H75A0511,Modugu Rajkumar,CSE,modugurajkumar@mictech.edu.in,6305003847,pdf
+24H75A0512,Musiboina Sai Rama Krishna,CSE,musiboinaramakrishna@mictech.edu.in,7330834588,pdf
+24H75A0513,Nanduri Neela Naga Sai,CSE,nandurineelanagasai@mictech.edu.in,6304822421,pdf
+24H75A0514,Pandiri Sai Lakshmi,CSE,pandirisailakshmi@mictech.edu.in,8985184366,pdf
+24H75A0516,Patan Suhana Hasin,CSE,patansuhanahasin@mictech.edu.in,7799221517,pdf
+24H75A0517,Pedamllu Sai Swetha,CSE,pedamllusaiswetha@mictech.edu.in,9542434635,pdf
+24H75A0518,Shaik Abdul Basha,CSE,shaikabdulbasha@mictech.edu.in,7569838237,pdf
+24H75A0519,Shaik Ameerabasha,CSE,shaikameerabasha@mictech.edu.in,9154857378,pdf
+24H75A0520,Siriveru Sai Teja,CSE,siriverusaiteja@mictech.edu.in,9550360436,pdf
+24H75A0522,Vaddi Radhika,CSE,vaddiradhika@mictech.edu.in,8331002540,pdf
+24H75A0523,Vemuri Harish,CSE,vemuriharish@mictech.edu.in,8143164809,pdf
+24H75A1201,Angirekula Aditya Sai,IT,angirekulaadityasai@mictech.edu.in,7842271464,pdf
+24H75A1202,Gandu Narasimha Swamy,IT,gandunswamy@mictech.edu.in,9392869036,pdf
+24H75A1203,Gangolu Kalpana,IT,gangolukalpana@mictech.edu.in,8106528869,pdf
+24H75A1204,Ithadi Vinay,IT,ithadivinay@mictech.edu.in,9381355953,pdf
+24H75A1205,Kallepalli Chandra Sekhara Sai,IT,kallepallisekharasai@mictech.edu.in,7730031863,pdf
+24H75A1206,Kolli Naga Venkata Reddy,IT,kollivenkatareddy@mictech.edu.in,7780245484,pdf
+24H75A1207,Koneru Vikas Anand,IT,koneruvikasanand@mictech.edu.in,7416830086,pdf
+24H75A1208,Leela Mounika Deepthi,IT,leelamdeepthi@mictech.edu.in,9392444201,pdf
+24H75A1209,Panchakarla Revanth Sai,IT,panchakarlarevanthsai@mictech.edu.in,9494881599,pdf
+24H75A1210,Sagarapu Lavanya,IT,sagarapulavanya@mictech.edu.in,8978215316,pdf
+24H75A1211,Thotakura Sai Krishna Tanmayi,IT,thotakurasaitanmayi@mictech.edu.in,9390499252,pdf
+24H75A1212,Vallepu Maha Lakshmi,IT,vallepumahalakshmi@mictech.edu.in,9121974322,pdf
+24H75A1213,Y Jayasimhareddy,IT,yjayasimhareddy@mictech.edu.in,7013140749,pdf
